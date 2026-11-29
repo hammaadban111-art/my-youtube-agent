@@ -45,8 +45,8 @@
     }
   },
   "latest_measurement": {
-    "measured_at": "2026-11-29T01:18:35Z",
-    "hours_after_upload": 422.1,
+    "measured_at": "2026-11-29T22:41:34Z",
+    "hours_after_upload": 443.5,
     "actual_views": 252,
     "likes": 5,
     "comment_count": 3,
@@ -559,16 +559,13 @@
     {
       "measured_at": "2026-11-29T01:18:35Z",
       "actual_views": 252
-    }
-  ],
-  "comments": [
+    },
     {
-      "author": "@CrustyWhiteBread",
-      "text": "DO NOT RECOMMEND THIS CHANNEL",
-      "likes": 0,
-      "published_at": "2026-11-11T13:20:57Z"
+      "measured_at": "2026-11-29T22:41:34Z",
+      "actual_views": 252
     }
   ],
+  "comments": [],
   "script": {
     "segments": [
       {
@@ -740,6 +737,6 @@
     "available": true,
     "reason": null,
     "disabled": false,
-    "checked_at": "2026-11-29T01:18:35Z"
+    "checked_at": "2026-11-29T22:41:34Z"
   }
 }
