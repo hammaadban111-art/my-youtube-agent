@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "EmTfD-0dRCo",
+  "title": "Twelve Hundred Hills Turn Brown Every Dry Season",
+  "url": "https://youtube.com/watch?v=EmTfD-0dRCo",
+  "uploaded_at": "2026-11-29T11:11:36Z",
+  "topic_subject": "Chocolate Hills",
+  "editorial": {},
+  "prediction": {
+    "predicted_views": 777,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 278,
+      "n_excluded_no_signal": 18,
+      "median_recent": 774.0,
+      "blended_baseline": 777,
+      "prior_views": 960,
+      "own_data_weight": 0.982,
+      "blend_k": 5,
+      "days_of_history": 122,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 777,
+      "low": 241,
+      "high": 2508,
+      "band_factor": 3.2,
+      "text": "241-2,508",
+      "basis": "about 3x either way, from backtested error (278 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "Over a thousand hills turn brown at the same time. They stand in Bohol, in the Philippines, spread across more than fifty square kilometres.",
+        "visual_query": "bohol philippines conical hills",
+        "visual_fallback": "green rolling hills"
+      },
+      {
+        "narration": "There are at least twelve hundred and sixty of them, some counts run past seventeen hundred, and most rise thirty to fifty metres in matching cones.",
+        "visual_query": "aerial view conical karst hills",
+        "visual_fallback": "aerial hills view"
+      },
+      {
+        "narration": "Nothing about that looks natural, so people reached for volcanoes: eruptions, a collapsed crater, some sudden shift in the earth.",
+        "visual_query": "tropical limestone karst landscape",
+        "visual_fallback": "limestone outcrop"
+      },
+      {
+        "narration": "There is no volcanic rock there. The hills are marine limestone, an old reef bed lifted above the sea and cracked by tectonic movement.",
+        "visual_query": "limestone cliff rock layers",
+        "visual_fallback": "rock strata"
+      },
+      {
+        "narration": "Rain, streams and groundwater dissolved away everything between them over millions of years. And the chocolate colour is just grass, drying out on schedule.",
+        "visual_query": "dry brown grass hills",
+        "visual_fallback": "dry grassland"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 118,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 2,
+    "subject": "Chocolate Hills",
+    "article": "Chocolate Hills",
+    "article_url": "https://en.wikipedia.org/wiki/Chocolate_Hills",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "The Chocolate Hills are in Bohol province in the Philippines and spread over more than 50 square kilometres, turning chocolate-brown when the grass covering them dries out in the dry season.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "86% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "There are a minimum of about 1,260 Chocolate Hills, with estimates running past 1,776, and the domes range from 30 to 50 metres high.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "67% of the claim's wording appears in the reference article, including 4 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Popular explanations for the Chocolate Hills have included sub-oceanic volcanism, the destruction of an active volcano and a sudden massive geologic shift.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "93% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The hills are conical karst of Late Pliocene to Early Pleistocene marine limestone, uplifted above sea level and fractured by tectonic processes, and the lack of volcanic rock refutes the volcanic theories.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "100% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The Chocolate Hills were shaped by dissolution of the limestone by rainfall, surface water and groundwater, and by stream erosion after uplift.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "92% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "Over a thousand hills turn brown at the same time.",
+        "stopping_power": 8,
+        "specificity": 8,
+        "open_loop": 9,
+        "no_context_required": 9,
+        "total": 34,
+        "why": "A synchronised change across a thousand objects, strange with no setup."
+      },
+      {
+        "text": "These Philippine hills are nearly identical cones.",
+        "stopping_power": 7,
+        "specificity": 7,
+        "open_loop": 7,
+        "no_context_required": 8,
+        "total": 29,
+        "why": "Static description, the shape the brief's watch cohort underperformed with."
+      },
+      {
+        "text": "Locals blamed two giants throwing mud at each other.",
+        "stopping_power": 8,
+        "specificity": 8,
+        "open_loop": 6,
+        "no_context_required": 7,
+        "total": 29,
+        "why": "Fun, but it frames the story as folklore rather than geology."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "The synchronised colour change is the detail that sounds impossible, and it opens the question of what a thousand matching hills actually are."
+    },
+    "opening_line": "Over a thousand hills turn brown at the same time."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'limestone cliff rock layers' failed: NoRelevantResults: No Pexels results for 'limestone cliff rock layers' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'rock strata'"
+    }
+  ],
+  "story_id": "st-2026-11-29T1107Z-chocolate-hills",
+  "packet_id": "2026-11-22",
+  "sources": [
+    {
+      "title": "Chocolate Hills - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chocolate_Hills",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Geologic History of Bohol (Bohol Provincial Government tourism)",
+      "url": "https://tourism.bohol.gov.ph/?p=13948",
+      "type": "government"
+    }
+  ]
+}
