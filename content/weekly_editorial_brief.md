@@ -2,11 +2,11 @@
 
 > Required input for weekly Claude Cowork research. Read this before drafting; use evidence as patterns, never as a license to repeat a subject.
 
-- Generated: `2026-11-27T07:23:19Z`
-- Usable records: 73 of 292 (1 throttle/no-signal excluded)
-- Evidence freshness: fresh (74 fresh; 218 stale or undated; freshness window 8 days)
-- Comparable early records: 66; median frozen views: 408
-- Hook-retention records: 67 (15 in hook-evidence cohort; minimum 4; sufficient); median hook hold: 81.8%
+- Generated: `2026-11-29T21:56:32Z`
+- Usable records: 73 of 297 (1 throttle/no-signal excluded)
+- Evidence freshness: fresh (74 fresh; 223 stale or undated; freshness window 8 days)
+- Comparable early records: 65; median frozen views: 445
+- Hook-retention records: 68 (16 in hook-evidence cohort; minimum 4; sufficient); median hook hold: 82.5%
 
 ## Required use
 
@@ -15,23 +15,24 @@
 3. Use strong and weak hook examples for structure only when the brief says hook evidence is sufficient. They come from the top early-performance cohort above the throttle floor, not high-retention low-distribution clips.
 4. Use frozen_views for early-performance comparisons and latest_views only as directional mature evidence.
 5. Write ONLY these story types and set editorial.story_type on every new story: ancient-site = a physical ancient place, ruin, burial or found object (e.g. Sutton Hoo, Teotihuacan, bog butter); natural-wonder = a strange natural place, animal or scientific phenomenon (e.g. Lake Vostok, Lake Kaindy, pitch drop); engineering-disaster = a building feat, structure, wreck or industrial disaster (e.g. Tacoma Narrows, Thames Tunnel). Do not write a person's life, a crime, a disappearance or a hoax, or a military weapon, war or secret government project, or an undeciphered script, code, puzzle or forgery: since mid-October those got about half the views. The packet validator enforces this.
-6. If evidence_status is stale or none, do not call a pattern current; research broadly and wait for fresh measurements before making a performance claim.
+6. LENGTH TEST: every new story sets editorial.length_seconds to the string "35" or "60" as its slot dictates, and writes 105-125 narration words in total for 35s or 215-240 for 60s (same 5 segments; a 60s story has room for one more twist, not slower prose). Slots: 2026-11-29T0607Z=35, 2026-11-29T1107Z=60, 2026-11-30T0607Z=60, 2026-11-30T1107Z=35, 2026-12-01T0607Z=35, 2026-12-01T1107Z=60, 2026-12-02T0607Z=60, 2026-12-02T1107Z=35, 2026-12-03T0607Z=35, 2026-12-03T1107Z=60, 2026-12-04T0607Z=60, 2026-12-04T1107Z=35, 2026-12-05T0607Z=35, 2026-12-05T1107Z=60, 2026-12-06T0607Z=60, 2026-12-06T1107Z=35, 2026-12-07T0607Z=35, 2026-12-07T1107Z=60, 2026-12-08T0607Z=60, 2026-12-08T1107Z=35, 2026-12-09T0607Z=35, 2026-12-09T1107Z=60, 2026-12-10T0607Z=60, 2026-12-10T1107Z=35, 2026-12-11T0607Z=35, 2026-12-11T1107Z=60, 2026-12-12T0607Z=60, 2026-12-12T1107Z=35, 2026-12-13T0607Z=35, 2026-12-13T1107Z=60. The packet validator enforces this.
+7. If evidence_status is stale or none, do not call a pattern current; research broadly and wait for fresh measurements before making a performance claim.
 
 ## Strong mature examples
 
-- **Pools Of Liquid Mercury Sat Under This Mexican Pyramid** — `Teotihuacan`; latest 1,241, frozen 1,048, hook 141.0%
-- **Turf Cutters Keep Finding Ancient Butter In Irish Bogs** — `Bog butter`; latest 1,206, frozen 1,117, hook 94.2%
-- **They Walled Off The Crater A Meteorite Left** — `Kaali crater`; latest 1,197, frozen 1,096, hook not captured
-- **Inside A New Zealand Cave, A Foot 3,300 Years Old** — `Megalapteryx`; latest 1,153, frozen 1,080, hook 105.8%
-- **230 Years Of Digging Under Oak Island Found Nothing** — `Oak Island`; latest 1,150, frozen 1,090, hook 94.3%
+- **Pools Of Liquid Mercury Sat Under This Mexican Pyramid** — `Teotihuacan`; latest 1,245, frozen 1,048, hook 141.0%
+- **They Walled Off The Crater A Meteorite Left** — `Kaali crater`; latest 1,217, frozen 1,096, hook 97.1%
+- **Turf Cutters Keep Finding Ancient Butter In Irish Bogs** — `Bog butter`; latest 1,209, frozen 1,117, hook 92.6%
+- **Kazakhstan Has A Forest That Stands Up Underwater** — `Lake Kaindy`; latest 1,198, frozen 1,023, hook 99.1%
+- **A Man Found The World's Biggest Cave, Then Lost It** — `Hang Son Doong`; latest 1,164, frozen 1,082, hook 100.0%
 
 ## Strong early examples
 
-- **Turf Cutters Keep Finding Ancient Butter In Irish Bogs** — `Bog butter`; latest 1,206, frozen 1,117, hook 94.2%
+- **Turf Cutters Keep Finding Ancient Butter In Irish Bogs** — `Bog butter`; latest 1,209, frozen 1,117, hook 92.6%
 - **Nine Thousand Years Ago The Roof Was The Street** — `Çatalhöyük`; latest 1,130, frozen 1,107, hook 84.8%
-- **They Walled Off The Crater A Meteorite Left** — `Kaali crater`; latest 1,197, frozen 1,096, hook not captured
-- **230 Years Of Digging Under Oak Island Found Nothing** — `Oak Island`; latest 1,150, frozen 1,090, hook 94.3%
-- **A Man Found The World's Biggest Cave, Then Lost It** — `Hang Son Doong`; latest 1,084, frozen 1,082, hook not captured
+- **They Walled Off The Crater A Meteorite Left** — `Kaali crater`; latest 1,217, frozen 1,096, hook 97.1%
+- **A Man Found The World's Biggest Cave, Then Lost It** — `Hang Son Doong`; latest 1,164, frozen 1,082, hook 100.0%
+- **Five Civilisations Got Credit For One Carved Rock** — `Dighton Rock`; latest 1,104, frozen 1,069, hook 97.7%
 
 ## Strong hook examples — top early-performance cohort
 
@@ -41,9 +42,9 @@
   - Opening: Nobody ever found the manhole cover a nuclear test launched. Nevada, August 27th, 1957. A two-thousand-pound steel lid, welded over a borehole.
 - **Seventy Sunken Ships Marked A City Egypt Forgot** — `Thonis-Heracleion`; latest 1,119, frozen 1,055, hook 147.4%
   - Opening: Divers found seventy ancient ships stacked in one bay. Abu Qir, east of Alexandria, seven kilometres offshore and six metres down.
-- **Pools Of Liquid Mercury Sat Under This Mexican Pyramid** — `Teotihuacan`; latest 1,241, frozen 1,048, hook 141.0%
+- **Pools Of Liquid Mercury Sat Under This Mexican Pyramid** — `Teotihuacan`; latest 1,245, frozen 1,048, hook 141.0%
   - Opening: Pools of liquid mercury sat under a Mexican pyramid. Teotihuacan, north-east of Mexico City. Seventeen metres down, sealed for about eighteen centuries.
-- **Japan's Underwater Staircase Was Never Built** — `Yonaguni Monument`; latest 1,086, frozen 1,047, hook 130.0%
+- **Japan's Underwater Staircase Was Never Built** — `Yonaguni Monument`; latest 1,088, frozen 1,047, hook 128.6%
   - Opening: Twenty-six metres down off Japan sits a stone staircase. Yonaguni, the far western tip of the Ryukyu Islands. A diver found it in 1986.
 
 ## Hook watch examples — same cohort
@@ -52,21 +53,21 @@
   - Opening: Giant stone heads lie face-up on a Turkish mountain. Over two thousand metres up Nemrut, broken off statues that once stood nine metres tall.
 - **Nazis Stole An Entire Room Made Of Amber** — `Amber Room`; latest 1,023, frozen 999, hook 60.0%
   - Opening: Nazis stole an entire room, wall panels and all. Over six tonnes of carved amber, crated out of a palace near Leningrad in 1941.
-- **Everest Gave Back A Climber After Seventy-Five Years** — `George Mallory`; latest 1,071, frozen 992, hook 83.4%
+- **Divers Found This Submarine's Crew Still At Their Posts** — `H. L. Hunley`; latest 1,015, frozen 929, hook 78.7%
+  - Opening: Divers found the crew still seated at their stations. Eight men. Inside a Confederate submarine that had been missing on the seabed since 1864.
+- **Everest Gave Back A Climber After Seventy-Five Years** — `George Mallory`; latest 1,071, frozen 992, hook 83.2%
   - Opening: Mallory's snow goggles were in his pocket, not his eyes. Everest, and he had been missing for seventy-five years.
 - **Nine Thousand Years Ago The Roof Was The Street** — `Çatalhöyük`; latest 1,130, frozen 1,107, hook 84.8%
   - Opening: This 9,000-year-old town had no streets at all. Southern Turkey, on the Konya Plain. No lanes, no doors at ground level. People came and went across the rooftops.
-- **One Funnel, 99 Years, Nine Drops Of Pitch** — `Pitch drop experiment`; latest 1,056, frozen 1,040, hook 87.5%
-  - Opening: A physicist watched one funnel for fifty-two years and saw nothing. John Mainstone took charge of the pitch drop experiment in 1961.
 
 ## Early-performance watchlist
 
 - **Someone Hid A Global Puzzle Hunt Inside One Image** — `Cicada 3301`; latest 56, frozen 28, hook 63.6%
-- **Every Wild Tree Of This Species Is Genetically Identical** — `Wollemi pine`; latest 120, frozen 39, hook 53.6%
+- **Every Wild Tree Of This Species Is Genetically Identical** — `Wollemi pine`; latest 121, frozen 39, hook 57.9%
 - **448 Pages In A Script No One Can Read** — `Rohonc Codex`; latest 63, frozen 47, hook 52.0%
 - **Doctors Told King George She Gave Birth To Rabbits** — `Mary Toft`; latest 122, frozen 52, hook 89.8%
 - **Britain's Missing Link Was A Filed Orangutan Jaw** — `Piltdown Man`; latest 73, frozen 55, hook 81.8%
 
 ## No-repeat source
 
-`weekly_editorial_brief.json` contains all 282 published subjects in `avoid_subjects`. Read that full list before choosing new subjects; `agent/packet.py` remains final enforcement.
+`weekly_editorial_brief.json` contains all 287 published subjects in `avoid_subjects`. Read that full list before choosing new subjects; `agent/packet.py` remains final enforcement.
