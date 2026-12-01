@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "KZTgRePUNhk",
+  "title": "Egypt Has A Stone Calendar Older Than Stonehenge",
+  "url": "https://youtube.com/watch?v=KZTgRePUNhk",
+  "uploaded_at": "2026-12-01T06:12:16Z",
+  "topic_subject": "Nabta Playa",
+  "editorial": {},
+  "prediction": {
+    "predicted_views": 777,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 282,
+      "n_excluded_no_signal": 18,
+      "median_recent": 774.0,
+      "blended_baseline": 777,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 124,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 777,
+      "low": 241,
+      "high": 2507,
+      "band_factor": 3.2,
+      "text": "241-2,507",
+      "basis": "about 3x either way, from backtested error (282 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "A stone calendar stands in the Sahara where nothing grows. Nabta Playa, southern Egypt, about 800 kilometres south of Cairo.",
+        "visual_query": "egyptian western desert sand",
+        "visual_fallback": "dry desert plain"
+      },
+      {
+        "narration": "Four sets of upright slabs in a ring barely four metres across. Raised around 4800 BC, which makes it older than Stonehenge.",
+        "visual_query": "standing stone circle desert",
+        "visual_fallback": "upright stone slabs"
+      },
+      {
+        "narration": "Nearby, whole cattle lie buried in clay-lined chambers with stone roofs. Why would desert herders build a calendar and a cattle crypt?",
+        "visual_query": "cattle herd dusty savanna",
+        "visual_fallback": "grazing cattle"
+      },
+      {
+        "narration": "Because this desert was not always a desert. Summer monsoons filled a shallow lake right here, then dried it out, year after year.",
+        "visual_query": "shallow desert lake monsoon",
+        "visual_fallback": "rain on sand"
+      },
+      {
+        "narration": "One gap between the slabs points at midsummer sunrise. The day the rains came back. A calendar built to find water.",
+        "visual_query": "desert sunrise over horizon",
+        "visual_fallback": "sunrise horizon glow"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 108,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 3,
+    "subject": "Nabta Playa",
+    "article": "Nabta Playa",
+    "article_url": "https://en.wikipedia.org/wiki/Nabta_Playa",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "Nabta Playa lies in southern Egypt about 800 km south of Cairo, in a hyper-arid part of the Sahara.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "73% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Nabta Playa's stone circle was built around 4800 BC, earlier than Stonehenge's stone settings of about 2500 BC.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "Wikipedia dates the stone circle to around 4800 BC with narrow slabs approximately aligned to the summer solstice, and describes the circle as roughly contemporary with the Goseck circle and Mnajdra. Wikipedia does not itself mention Stonehenge; the comparison is carried by Astronomy Magazine, which states Nabta Playa is older than Stonehenge, and by Stonehenge's conventional stone-setting date of about 2500 BC. The narration's 'about four metres across' matches the reported 12-foot diameter.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://www.astronomy.com/observing/nabta-playa-the-worlds-first-astronomical-site-was-built-in-africa-and-is-older-than-stonehenge/"
+      },
+      {
+        "claim": "From about 5500 BC people at Nabta Playa buried sacrificed cattle in clay-lined, roofed chambers covered by rough stone tumuli.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "93% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Nabta Playa was a seasonal lake filled by summer monsoon rains during the African Humid Period.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "83% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The narrow slabs of Nabta Playa's circle are approximately aligned with summer solstice sunrise.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "100% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "A stone calendar stands in the Sahara where nothing grows.",
+        "stopping_power": 9,
+        "specificity": 8,
+        "open_loop": 9,
+        "no_context_required": 10,
+        "total": 36,
+        "why": "Leads on the contradiction between the object and the landscape, which is the loop."
+      },
+      {
+        "text": "Herders buried whole cattle in roofed, clay-lined stone rooms.",
+        "stopping_power": 8,
+        "specificity": 9,
+        "open_loop": 7,
+        "no_context_required": 8,
+        "total": 32,
+        "why": "Leads on the strangest single act, but needs the desert explained to land."
+      },
+      {
+        "text": "This stone circle beat Stonehenge by two thousand years.",
+        "stopping_power": 7,
+        "specificity": 8,
+        "open_loop": 5,
+        "no_context_required": 9,
+        "total": 29,
+        "why": "Leads on a comparison, which is a ranking rather than a question."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "Only this one poses a question the resolution actually answers - why build a calendar here - and it needs no knowledge of Egypt or megaliths."
+    },
+    "opening_line": "A stone calendar stands in the Sahara where nothing grows."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 0 anchored query 'egyptian western desert sand' failed: NoRelevantResults: No Pexels results for 'egyptian western desert sand' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'dry desert plain'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'shallow desert lake monsoon' failed: NoRelevantResults: No Pexels results for 'shallow desert lake monsoon' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'rain on sand'"
+    }
+  ],
+  "story_id": "st-2026-12-01T0607Z-nabta-playa",
+  "packet_id": "2026-11-25",
+  "sources": [
+    {
+      "title": "Nabta Playa - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nabta_Playa",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Nabta Playa: the world's first astronomical site was built in Africa and is older than Stonehenge - Astronomy Magazine",
+      "url": "https://www.astronomy.com/observing/nabta-playa-the-worlds-first-astronomical-site-was-built-in-africa-and-is-older-than-stonehenge/",
+      "type": "science-journalism"
+    },
+    {
+      "title": "Oldest astronomical megalith alignment discovered in southern Egypt - University of Colorado Boulder (on Malville, Wendorf et al., Nature 1998)",
+      "url": "https://www.colorado.edu/today/1998/03/30/oldest-astronomical-megalith-alignment-discovered-southern-egypt-science-team",
+      "type": "university-press-release"
+    }
+  ]
+}
