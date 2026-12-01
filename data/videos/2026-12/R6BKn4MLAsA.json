@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "R6BKn4MLAsA",
+  "title": "Put This Lake In A Jar And It Stays Pink",
+  "url": "https://youtube.com/watch?v=R6BKn4MLAsA",
+  "uploaded_at": "2026-12-01T11:10:44Z",
+  "topic_subject": "Lake Hillier",
+  "editorial": {},
+  "prediction": {
+    "predicted_views": 777,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 282,
+      "n_excluded_no_signal": 18,
+      "median_recent": 774.0,
+      "blended_baseline": 777,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 124,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 777,
+      "low": 241,
+      "high": 2507,
+      "band_factor": 3.2,
+      "text": "241-2,507",
+      "basis": "about 3x either way, from backtested error (282 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "Scoop this lake into a jar and it stays pink. Lake Hillier, on Middle Island off Western Australia's south coast.",
+        "visual_query": "pink salt lake aerial",
+        "visual_fallback": "pink water"
+      },
+      {
+        "narration": "Six hundred metres long, and salt levels close to the Dead Sea. Matthew Flinders' crew rowed ashore and logged it in 1802.",
+        "visual_query": "western australia coastal island",
+        "visual_fallback": "rocky coastline scrub"
+      },
+      {
+        "narration": "For two centuries the blame went to one salt-loving alga. Nobody had actually tested the water. So what is that colour made of?",
+        "visual_query": "salt crust lake shore",
+        "visual_fallback": "white salt crust"
+      },
+      {
+        "narration": "Then a sequencing team finally read the lake's DNA. About a third of every read came back as the same single bacterium.",
+        "visual_query": "laboratory dna sequencing work",
+        "visual_fallback": "science laboratory"
+      },
+      {
+        "narration": "Salinibacter ruber. Its red pigment floods the entire cell instead of sitting in a chloroplast, so the pink never settles out.",
+        "visual_query": "microscope red bacteria culture",
+        "visual_fallback": "microscope slide"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 108,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 3,
+    "subject": "Lake Hillier",
+    "article": "Lake Hillier",
+    "article_url": "https://en.wikipedia.org/wiki/Lake_Hillier",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "Lake Hillier's pink colour is permanent and does not change when the water is placed in a container.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "92% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Lake Hillier is about 600 m long on Middle Island in Western Australia's Recherche Archipelago, its salt content is comparable to the Dead Sea's, and Matthew Flinders' expedition recorded it on 15 January 1802.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "95% of the claim's wording appears in the reference article, including 3 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The lake's colour was long attributed to the alga Dunaliella salina, with no formal investigation of the cause until recent sequencing work.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "Australian Geographic states the colouration was thought to be due to Dunaliella salina but that no formal investigations had been performed until recently, and the metagenomic paper calls itself the first metagenomic study to address the source of the colour. Wikipedia's description of Dunaliella salina as a 'red alga' is itself inaccurate - it is generally classed as a green alga producing red carotenoids - so the narration says only 'one salt-loving alga'.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://australiangeographic.com.au/?p=19041"
+      },
+      {
+        "claim": "In the eXtreme Microbiome Project's sequencing of Lake Hillier water, about a third of the DNA reads matched a single bacterium, Salinibacter ruber.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "69% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Bacterioruberin, the red pigment of Salinibacter ruber, is spread across the whole bacterial cell rather than confined to chloroplasts as algal pigments are.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "94% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "Scoop this lake into a jar and it stays pink.",
+        "stopping_power": 10,
+        "specificity": 9,
+        "open_loop": 9,
+        "no_context_required": 10,
+        "total": 38,
+        "why": "Leads on a test the viewer can imagine doing, which rules out the easy explanation."
+      },
+      {
+        "text": "An Australian lake is the colour of bubblegum, permanently.",
+        "stopping_power": 8,
+        "specificity": 7,
+        "open_loop": 6,
+        "no_context_required": 9,
+        "total": 30,
+        "why": "Leads on the look of it, which a photo already answers."
+      },
+      {
+        "text": "Flinders rowed ashore in 1802 and logged a pink lake.",
+        "stopping_power": 6,
+        "specificity": 8,
+        "open_loop": 6,
+        "no_context_required": 6,
+        "total": 26,
+        "why": "Leads on the first record, which means little without knowing who Flinders is."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "It is the only one that kills the obvious explanation in the same breath as raising the question, which keeps the loop open to the final line."
+    },
+    "opening_line": "Scoop this lake into a jar and it stays pink."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 1 anchored query 'western australia coastal island' failed: NoRelevantResults: No Pexels results for 'western australia coastal island' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'rocky coastline scrub'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'laboratory dna sequencing work' failed: NoRelevantResults: No Pexels results for 'laboratory dna sequencing work' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'science laboratory'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 4 anchored query 'microscope red bacteria culture' failed: NoRelevantResults: No Pexels results for 'microscope red bacteria culture' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'microscope slide'"
+    }
+  ],
+  "story_id": "st-2026-12-01T1107Z-lake-hillier",
+  "packet_id": "2026-11-25",
+  "sources": [
+    {
+      "title": "Lake Hillier - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lake_Hillier",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Metagenomic analysis of the pink lake Lake Hillier microbiome (PMC9768965)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9768965",
+      "type": "peer-reviewed-paper"
+    },
+    {
+      "title": "How an Australian lake turned bubble-gum pink - Australian Geographic",
+      "url": "https://australiangeographic.com.au/?p=19041",
+      "type": "science-journalism"
+    }
+  ]
+}
