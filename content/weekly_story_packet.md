@@ -1,202 +1,12 @@
-# Weekly story packet `2026-11-29`
+# Weekly story packet `2026-12-02`
 
-- Generated 2026-11-29T15:30:50Z by `claude-opus-5`
-- Editorial brief: `content/weekly_editorial_brief.json` (73 usable records; SHA `cbc9bbb969f3`)
+- Generated 2026-12-02T15:29:23Z by `claude-opus-5`
+- Editorial brief: `content/weekly_editorial_brief.json` (73 usable records; SHA `f1fc6d825e10`)
 - Niche: unsolved mysteries and bizarre history
-- 14 slots, Mon 2026-11-30 11:37 IST through Sun 2026-12-06 16:37 IST
+- 14 slots, Thu 2026-12-03 11:37 IST through Wed 2026-12-09 16:37 IST
 - Cadence: 2 uploads/day at 11:37 IST, 16:37 IST
 
 The JSON alongside this file is what the pipeline actually reads; this is the readable copy.
-
-## Mon 2026-11-30 11:37 IST — Coral Castle
-
-**Nine Tons Of Stone Swung On One Finger**  
-`st-2026-11-30T0607Z-coral-castle` · status `proposed`
-
-Coral Castle, near Homestead in Miami-Dade County, Florida, was built single-handedly by Latvian immigrant Edward Leedskalnin (1887-1951) from about 1,100 short tons of oolite limestone quarried on site, fastened without mortar. He began at Florida City around 1923 and from about 1936 spent roughly three years moving the components about 10 miles north. The best-known piece is an eight-foot, nine-short-ton revolving gate carved to within a quarter inch of its opening and balanced so well a child could turn it. Leedskalnin never explained his method beyond 'the laws of weight and leverage'; popular accounts credit reverse magnetism or levitation, claims that have been repudiated. Photographs, eyewitness accounts including Orval Irwin's, and a 1944 film show simple pulleys, chain hoists and leverage. The gate stopped turning in 1986; six men and a 50-ton crane removed it, revealing a metal shaft through a drilled hole seated on an old truck bearing that had rusted solid. It was reinstalled on 23 July 1986 and failed again in 2005.
-
-Editorial rationale:
-
-The brief's top hook cohort opens on a physical impossibility carrying a hard number (Teotihuacan 141.2%, Thonis-Heracleion 147.4%), so this hook leads with nine tons moving on one finger instead of the builder's eccentricity.
-
-Narration:
-
-1. A nine-ton gate turned at the push of one finger. Homestead, Florida. Edward Leedskalnin cut and raised every stone alone.  
-   *footage:* `south florida limestone quarry` (fallback `carved stone wall`)
-2. Eleven hundred tons of oolite limestone. Thrones, a tower, a thirty-ton block. He worked at night and never let anyone watch.  
-   *footage:* `oolite limestone block wall` (fallback `rough quarried stone`)
-3. Then he moved the finished castle ten miles north. It took three years. So how does one small man balance nine tons that precisely?  
-   *footage:* `florida flat scrubland road` (fallback `flat southern farmland`)
-4. In 1986 the gate jammed. Six men and a fifty-ton crane lifted it out, and engineers finally saw the inside.  
-   *footage:* `heavy crane lifting stone` (fallback `industrial crane work`)
-5. A steel shaft through a drilled hole, resting on a used truck bearing. Rusted solid. No magnetism. Just leverage and one good bearing.  
-   *footage:* `rusted steel bearing closeup` (fallback `rusted metal parts`)
-
-Sources:
-
-- [Coral Castle - Wikipedia](https://en.wikipedia.org/wiki/Coral_Castle)
-- [Mystery of the Coral Castle Explained - Live Science](https://www.livescience.com/41075-coral-castle)
-- [Coral Castle (Rock Gate), National Register of Historic Places #84000840 - National Park Service](https://npgallery.nps.gov/AssetDetail/NRIS/84000840)
-
-Thumbnail: A massive rough-cut pale limestone gate standing in a gap in a mortarless stone wall under bright south Florida sun, a single human hand resting lightly against its edge for scale, deep shadow inside the gateway, palm fronds at the frame edge.
-
-## Mon 2026-11-30 16:37 IST — Varna Necropolis
-
-**Bulgaria's Oldest Gold Sat In Graves With No Bodies**  
-`st-2026-11-30T1107Z-varna-necropolis` · status `proposed`
-
-The Varna Necropolis, a Chalcolithic cemetery on the Black Sea coast of Bulgaria, was found by accident in October 1972 by excavator operator Raycho Marinov; Dimitar Zlatarski recognised its importance and excavation ran under Mihail Lazarov and Ivan Ivanov from 1972. 294 graves have been found, containing about 3,000 gold artefacts weighing roughly 6 kg in total, which Slavchev (2010) notes exceeds by several times all gold of the same millennium found at other excavated sites worldwide. Radiocarbon work published in 2006 dates the graves to 4569-4340 BC. Grave 43 held more gold than any other find of the epoch, from a man over 60, first read as a prince and now more often read as a smith. Some graves hold grave goods but no skeleton; these cenotaphs are the richest in gold, three contained masks of unbaked clay, and three graves together held more than half the cemetery's gold, each with a scepter.
-
-Editorial rationale:
-
-Marree Man (frozen 2) and Piltdown Man (frozen 55) sit on the brief's early-performance watchlist, so this avoids the 'nobody knows who made it' framing and opens instead on a concrete absence: the richest grave holding no body.
-
-Narration:
-
-1. The richest grave in this cemetery had no body. Varna, Bulgaria, on the Black Sea coast. A Copper Age burial ground.  
-   *footage:* `black sea coast bulgaria` (fallback `coastal hillside`)
-2. An excavator operator cut into it by accident in 1972. Under him: 294 graves, about three thousand gold objects, six kilograms.  
-   *footage:* `archaeological excavation trench dig` (fallback `soil excavation`)
-3. The gold dates to roughly 4,500 BC, well before Egypt's first dynasty. And the graves packed with the most of it held no skeleton at all.  
-   *footage:* `ancient gold ornaments museum` (fallback `gold artefacts`)
-4. Three of those empty graves held something else instead: a face modelled in unbaked clay, set exactly where a head should lie.  
-   *footage:* `unbaked clay face sculpture` (fallback `clay mask`)
-5. Archaeologists call them cenotaphs. Graves for the dead who never came home. The gold went in anyway, and a clay face stood in.  
-   *footage:* `copper age burial ground` (fallback `earth grave pit`)
-
-Sources:
-
-- [Varna Necropolis - Wikipedia](https://en.wikipedia.org/wiki/Varna_Necropolis)
-- [Mystery of the Varna Gold - Smithsonian Magazine](https://www.smithsonianmag.com/travel/varna-bulgaria-gold-graves-social-hierarchy-prehistoric-archaelogy-smithsonian-journeys-travel-quarterly-180958733/)
-- [Varna - the oldest gold treasure in the world (Varna municipality, official)](https://visit.varna.bg/en/varna_oldest_gold_treasure_in_the_world.html)
-
-Thumbnail: A shallow dark earth grave pit photographed from directly above, bright thin gold ornaments and beads laid out in the shape of a human body but with no bones present, a crude unbaked clay face at the top where a skull would be, cool brown soil against warm gold.
-
-## Tue 2026-12-01 11:37 IST — Nabta Playa
-
-**Egypt Has A Stone Calendar Older Than Stonehenge**  
-`st-2026-12-01T0607Z-nabta-playa` · status `proposed`
-
-Nabta Playa is a Neolithic site in Egypt's Western Desert, about 800 km south of Cairo and 100 km west of Abu Simbel, discovered and studied by Fred Wendorf with Romuald Schild and J. McKim Malville. Occupation dates to about 7500 BC. A small stone circle roughly four metres across, made of four sets of upright slabs, was built around 4800 BC, and its narrow slots are approximately aligned with summer solstice sunrise; Malville et al. date the wider megalith period to about 4500-3600 BC. From about 5500 BC a pastoral group buried sacrificed cattle in clay-lined, roofed chambers under rough stone tumuli. The playa was a seasonal lake filled by summer monsoon rains, so midsummer marked the return of water. The 1998 Nature paper by Malville, Wendorf and colleagues reported the astronomical alignments. Claims of Sirius, Arcturus and Orion's Belt alignments, and Brophy and Rosen's much earlier 6270/6088 BC dates, are contested: Malville et al. (2007) call Brophy's dates inconsistent with the archaeology and note the C-line stones rest on dunes. Wikipedia describes Brophy as a pseudoarchaeologist. The script therefore uses only the solstice alignment and the monsoon lake.
-
-Editorial rationale:
-
-Catalhoyuk (frozen 1,107) and Shigir Idol (frozen 1,101) are strong early examples built on deep-prehistory places, and Kaali crater's hook (97.8%) opens on people building something impossible into a landscape, so this leads on a calendar standing in dead desert.
-
-Narration:
-
-1. A stone calendar stands in the Sahara where nothing grows. Nabta Playa, southern Egypt, about 800 kilometres south of Cairo.  
-   *footage:* `egyptian western desert sand` (fallback `dry desert plain`)
-2. Four sets of upright slabs in a ring barely four metres across. Raised around 4800 BC, which makes it older than Stonehenge.  
-   *footage:* `standing stone circle desert` (fallback `upright stone slabs`)
-3. Nearby, whole cattle lie buried in clay-lined chambers with stone roofs. Why would desert herders build a calendar and a cattle crypt?  
-   *footage:* `cattle herd dusty savanna` (fallback `grazing cattle`)
-4. Because this desert was not always a desert. Summer monsoons filled a shallow lake right here, then dried it out, year after year.  
-   *footage:* `shallow desert lake monsoon` (fallback `rain on sand`)
-5. One gap between the slabs points at midsummer sunrise. The day the rains came back. A calendar built to find water.  
-   *footage:* `desert sunrise over horizon` (fallback `sunrise horizon glow`)
-
-Sources:
-
-- [Nabta Playa - Wikipedia](https://en.wikipedia.org/wiki/Nabta_Playa)
-- [Nabta Playa: the world's first astronomical site was built in Africa and is older than Stonehenge - Astronomy Magazine](https://www.astronomy.com/observing/nabta-playa-the-worlds-first-astronomical-site-was-built-in-africa-and-is-older-than-stonehenge/)
-- [Oldest astronomical megalith alignment discovered in southern Egypt - University of Colorado Boulder (on Malville, Wendorf et al., Nature 1998)](https://www.colorado.edu/today/1998/03/30/oldest-astronomical-megalith-alignment-discovered-southern-egypt-science-team)
-
-Thumbnail: A small ring of weathered upright sandstone slabs on flat cracked desert pan in southern Egypt at dawn, long shadows stretching from each stone, a low orange sun sitting exactly in a gap between two slabs, empty pale sand to the horizon.
-
-## Tue 2026-12-01 16:37 IST — Lake Hillier
-
-**Put This Lake In A Jar And It Stays Pink**  
-`st-2026-12-01T1107Z-lake-hillier` · status `proposed`
-
-Lake Hillier is a saline lake on the edge of Middle Island, the largest island of Western Australia's Recherche Archipelago, about 600 m long and 250 m wide with a surface area of 15 ha. Matthew Flinders' expedition visited on 15 January 1802 and his journal is the first written record; the lake was later named after William Hillier, an HMS Investigator crew member who died on 20 May 1803. Its salt content is comparable to the Dead Sea's, and the pink colour is permanent, persisting when the water is placed in a container. The colour was long attributed to the alga Dunaliella salina without formal investigation. Ken McGrath's eXtreme Microbiome Project sequenced water and sediment; about a third of the reads matched a single bacterium, Salinibacter ruber, alongside ten halophilic bacterial species and several Dunaliella species. The peer-reviewed metagenomic analysis describes a community of multiple pigment producers including Dunaliella, Salinibacter, Halobacillus, Psychroflexus and Halorubrum, and is the first metagenomic study to address the colour's source. Bacterioruberin is spread across the whole bacterial cell, unlike algal pigments confined to chloroplasts.
-
-Editorial rationale:
-
-The brief's strongest hooks state a flat strange fact the viewer can picture instantly (Bog butter 93.9%, Kaali crater 97.8%), so this opens on a jar of water staying pink rather than on the lake's location or its discovery date.
-
-Narration:
-
-1. Scoop this lake into a jar and it stays pink. Lake Hillier, on Middle Island off Western Australia's south coast.  
-   *footage:* `pink salt lake aerial` (fallback `pink water`)
-2. Six hundred metres long, and salt levels close to the Dead Sea. Matthew Flinders' crew rowed ashore and logged it in 1802.  
-   *footage:* `western australia coastal island` (fallback `rocky coastline scrub`)
-3. For two centuries the blame went to one salt-loving alga. Nobody had actually tested the water. So what is that colour made of?  
-   *footage:* `salt crust lake shore` (fallback `white salt crust`)
-4. Then a sequencing team finally read the lake's DNA. About a third of every read came back as the same single bacterium.  
-   *footage:* `laboratory dna sequencing work` (fallback `science laboratory`)
-5. Salinibacter ruber. Its red pigment floods the entire cell instead of sitting in a chloroplast, so the pink never settles out.  
-   *footage:* `microscope red bacteria culture` (fallback `microscope slide`)
-
-Sources:
-
-- [Lake Hillier - Wikipedia](https://en.wikipedia.org/wiki/Lake_Hillier)
-- [Metagenomic analysis of the pink lake Lake Hillier microbiome (PMC9768965)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9768965)
-- [How an Australian lake turned bubble-gum pink - Australian Geographic](https://australiangeographic.com.au/?p=19041)
-
-Thumbnail: Aerial view of a small bubblegum-pink saline lake ringed by white salt crust and dark green scrub, separated by a thin strip of pale sand from deep blue-green ocean, bright midday Western Australian light, strong pink against blue.
-
-## Wed 2026-12-02 11:37 IST — Citicorp Center
-
-**A Student's Question Nearly Toppled A Manhattan Tower**  
-`st-2026-12-02T0607Z-citicorp-center` · status `proposed`
-
-Citicorp Center (now 601 Lexington Avenue), completed 1977, is a 59-storey Manhattan tower carried on four 112-foot stilts placed mid-side rather than at the corners, because St. Peter's Lutheran Church held the northwest corner and wanted structural separation. Bethlehem Steel substituted bolted for welded chevron-brace joints in 1974. In June 1978 engineering student Diane Hartley's question about quartering winds led William LeMessurier to recalculate; he found the bolted joints badly overloaded, with a one-in-sixteen annual chance of a toppling wind if the tuned mass damper lost power. Steel plates were welded over the joints at night between August and October 1978, during a New York newspaper strike, raising the figure to one in 700. The episode only became public in a 1995 New Yorker article. A 2019 NIST reassessment concluded the quartering-wind loads were less severe than LeMessurier and Hartley had believed.
-
-Editorial rationale:
-
-The brief's top hook cohort (Operation Plumbbob 190.7%, Thonis-Heracleion 147.4%) opens on a flat impossible-sounding statement instead of a date, so this leads with a student's question toppling a skyscraper and holds the secret repair for the last segment.
-
-Narration:
-
-1. A student's question nearly toppled a Manhattan skyscraper. Citicorp Center, 601 Lexington Avenue, fifty-nine storeys of silver aluminium. It stands on four enormous stilts, each about thirty-four metres tall. And they sit at the middle of each side, not under the corners.  
-   *footage:* `manhattan midtown skyscraper skyline` (fallback `city skyline`)
-2. The corners hang about seventy-two feet out over nothing. St. Peter's Lutheran Church wanted its sanctuary kept structurally separate, so the leg planned for that corner was dropped. William LeMessurier framed the tower with chevron braces, and his drawings called for welded joints.  
-   *footage:* `manhattan church beside skyscraper` (fallback `stone church`)
-3. Then Bethlehem Steel swapped the welds for bolts, in 1974, to save money. LeMessurier's office approved it; he never heard. Nobody had run the numbers on one case. What happens when a storm hits a corner of this thing instead of a flat wall?  
-   *footage:* `new york steel bolted girders` (fallback `bolted steel`)
-4. In June 1978 an engineering student, Diane Hartley, asked exactly that. LeMessurier redid the maths and went cold. Quartering winds loaded those bolted joints far harder than the code had assumed. With the tower's damper switched off, a storm strong enough to topple it had a one-in-sixteen chance in any year.  
-   *footage:* `manhattan tower storm clouds` (fallback `storm sky`)
-5. So they fixed it in secret. Welders came in at night from August 1978, laying steel plates over every bolted joint, and finished in October. A newspaper strike was on, and almost nobody was told. The city only found out in 1995, from a magazine article.  
-   *footage:* `night welding high rise construction` (fallback `welding sparks`)
-
-Sources:
-
-- [601 Lexington Avenue - Wikipedia](https://en.wikipedia.org/wiki/601_Lexington_Avenue)
-
-Thumbnail: A silver-grey Manhattan skyscraper with a steeply sloped top seen from street level at night, its base lifted on four pale columns with lit office floors above, a single welder's arc glowing in one dark corner of the structure.
-
-## Wed 2026-12-02 16:37 IST — Moeraki Boulders
-
-**Crack These New Zealand Boulders Open, They're Hollow**  
-`st-2026-12-02T1107Z-moeraki-boulders` · status `proposed`
-
-The Moeraki Boulders lie on Koekohe Beach on the wave-cut Otago coast of New Zealand's South Island, between Moeraki and Hampden, in a protected scientific reserve. About a third are 0.5-1.0 m in diameter and two-thirds are 1.5-2.2 m. They are grey septarian concretions of mud, fine silt and clay cemented by calcite, which makes up roughly 10-20% of the outer rims of the larger boulders; growth was driven by mass diffusion of calcium rather than fluid flow. They formed inside the Paleocene mudstone of the Moeraki Formation, dated by its foraminifera, and coastal erosion exhumed them and concentrated them on the beach. A diffusion model estimates the larger roughly 2 m boulders took about 4 to 5.5 million years to grow while 10 to 50 m of marine mud accumulated above them. Large septarian cracks radiate from a hollow core lined with scalenohedral calcite crystals; they formed after the concretion grew and were filled progressively by brown and then yellow calcite spar when a sea-level drop let fresh groundwater through the mudstone. The process that creates septaria remains unresolved. Local Maori tradition describes the boulders as eel baskets, calabashes and kumara washed ashore from the wreck of the Araiteuru canoe.
-
-Editorial rationale:
-
-Shigir Idol (frozen 1,101) and Bog butter (frozen 1,117) are strong early examples that both open on an object pulled from ground that should not have held it, so this leads on the hollow interior rather than the beach view.
-
-Narration:
-
-1. Crack one of these boulders open and it is hollow inside. Koekohe Beach, on the Otago coast of New Zealand's South Island.  
-   *footage:* `otago coast beach boulders` (fallback `round stone boulders`)
-2. Most are over a metre and a half across. Some reach 2.2 metres, round as cannonballs, half-buried in dark sand.  
-   *footage:* `dark sand beach waves` (fallback `wet sand shoreline`)
-3. They are not sea-worn pebbles. Each one grew inside soft marine mud, the way a pearl grows inside a shell, only far slower.  
-   *footage:* `grey marine mudstone cliff` (fallback `eroding mud cliff`)
-4. Calcite cemented mud into a ball for roughly four million years, while 10 to 50 metres of sediment piled up above it.  
-   *footage:* `calcite crystal rock interior` (fallback `crystal rock surface`)
-5. Then cracks opened and filled with yellow calcite. The waves never shaped these boulders. They only dug them back out.  
-   *footage:* `south island coastal erosion` (fallback `waves eroding cliffs`)
-
-Sources:
-
-- [Moeraki Boulders - Wikipedia](https://en.wikipedia.org/wiki/Moeraki_Boulders)
-- [Moeraki Boulders: the giant marbles of New Zealand - Deposits Magazine](https://depositsmag.com/2015/12/29/moeraki-boulders-giant-marbles-of-new-zealand-2/)
-- [Moeraki Boulders - Te Ara, the Encyclopedia of New Zealand (NZ Government)](https://www.teara.govt.nz/en/node/23990)
-
-Thumbnail: A broken spherical grey boulder on a wave-washed Otago beach, its cracked interior showing a hollow centre lined with pale yellow calcite crystals, other intact spheres half-buried in dark wet sand behind it, flat overcast southern light.
 
 ## Thu 2026-12-03 11:37 IST — Pando
 
@@ -440,4 +250,200 @@ Sources:
 - [Dallol (town) - Wikipedia](https://en.wikipedia.org/wiki/Dallol_(town))
 
 Thumbnail: A searing salt plain in the Afar lowlands with bright yellow and rust-orange mineral crusts rimming small steaming green pools, heat distortion above white salt, dark volcanic hills on the horizon.
+
+## Mon 2026-12-07 11:37 IST — Nubian pyramids
+
+**Sudan Has More Pyramids Than Egypt Does**  
+`st-2026-12-07T0607Z-nubian-pyramids` · status `proposed`
+
+About 255 pyramids are attributed to the Nubians across El-Kurru, Nuri, Jebel Barkal and Meroe in modern Sudan, built between roughly 750 BC and 350 AD; Wikipedia states this is more than double the number built in ancient Egypt, and National Geographic and Al Jazeera both report that the Meroe necropolis alone gives Sudan more pyramids than Egypt. They are small (6-30 m) and very steep (about 70 degrees) against Egypt's 40-50 degrees, and unlike Egyptian pyramids the burial chamber was cut below the structure and reached by a stairway sealed after the funeral, so the pyramid worked as a marker. In 1834 Giuseppe Ferlini looted Meroe for treasure and is held responsible for destroying the tops of around forty pyramids; at Wad ban Naqa he levelled Queen Amanishakheto's pyramid from the top and took dozens of gold and silver pieces.
+
+Editorial rationale:
+
+The brief's top hook cohort (Indus script 198 percent, Teotihuacan 141 percent hook hold) all open on a flat impossible-sounding comparison before any context, so this hook states the Sudan-over-Egypt count in six words and holds the location back to segment one.
+
+Narration:
+
+1. Sudan has more pyramids than Egypt. Over two hundred of them stand in the desert at Meroe, and almost nobody visits.  
+   *footage:* `meroe sudan desert pyramids` (fallback `desert dunes`)
+2. They look wrong if you know Giza. Narrow, steep, barely twenty metres tall, pitched at about seventy degrees where Egypt's pyramids slope at forty to fifty.  
+   *footage:* `nubian pyramid steep sandstone sudan` (fallback `sandstone ruins`)
+3. And the kings were never sealed inside them. So what was a Nubian pyramid actually for?  
+   *footage:* `sudanese desert necropolis ruins` (fallback `desert ruins`)
+4. In 1834 an Italian doctor, Giuseppe Ferlini, went to Meroe hunting treasure and smashed the tops off around forty pyramids. Inside one he found a queen's gold jewellery.  
+   *footage:* `nubian pyramid rubble sudan desert` (fallback `broken stone`)
+5. But the real tombs were underneath, cut into the bedrock and reached by a stairway that was filled in after the funeral. The pyramid was only the headstone.  
+   *footage:* `nubian rock cut tomb chamber` (fallback `stone stairway`)
+
+Sources:
+
+- [Nubian pyramids - Wikipedia](https://en.wikipedia.org/wiki/Nubian_pyramids)
+- [The pyramids left by Nubian kings at Meroe - National Geographic](https://www.nationalgeographic.com/history/history-magazine/article/ancient-egypt-nubian-kingdom-pyramids-sudan)
+- [The Forgotten Pyramids of Sudan - JSTOR Daily](https://daily.jstor.org/forgotten-pyramids-sudan)
+- [Pictures of Sudan's forgotten Nubian pyramids - Al Jazeera](https://www.aljazeera.com/gallery/2015/4/5/pictures-of-sudans-forgotten-nubian-pyramids)
+
+Thumbnail: A dense field of narrow, steep-sided sandstone pyramids rising from rippled orange desert sand at low sun, several with their apexes broken off, long shadows raking across the dunes.
+
+## Mon 2026-12-07 16:37 IST — Vajont Dam
+
+**Italy's Tallest Dam Survived The Wave That Went Over It**  
+`st-2026-12-07T1107Z-vajont-dam` · status `proposed`
+
+The Vajont Dam in the Italian Alps is a 262 m double-curvature concrete arch dam completed in 1959. On 9 October 1963 about 260 million cubic metres of Monte Toc, a slab roughly 2 km long, slid into the reservoir; roughly 50 million cubic metres of water overtopped the crest in a wave variously estimated at 150-250 m. The dam itself was largely unaffected and still stands. The official death toll recorded by Italy's Civil Protection service is 1,917. The instability was known in advance: experts warned SADE in 1959, an 800,000 cubic metre slide entered the lake in November 1960, SADE's own 1962 model tests indicated a landslide wave could overtop the dam if the water came within 20 m of the crest, creep reached 25.4 cm/day in September 1963 and about 1 m/day the day before, and a late drawdown decided on 26 September 1963 failed to stop it. The courts tried SADE and ENEL engineers for manslaughter, and in 1997 Montedison, which had acquired SADE, was ordered to compensate the municipalities.
+
+Editorial rationale:
+
+The brief measures engineering-disaster as the strongest story type (median 996 views, 64 percent reaching 800), and its highest-retention hooks state a contradiction instead of describing a scene, so this hook puts the surviving dam and the lost valley in one sentence.
+
+Narration:
+
+1. A mountain fell into this reservoir and the dam held. Vajont, in the Italian Alps, north of Venice. Two hundred and sixty-two metres of curved concrete, one of the tallest dams ever built, and on the night of the ninth of October 1963 it barely got scratched.  
+   *footage:* `vajont dam italian alps` (fallback `concrete dam`)
+2. What fell was a slab of Monte Toc about two kilometres long. It dropped into the lake in under a minute and shoved the water out. Fifty million cubic metres of it went clean over the crest of the dam.  
+   *footage:* `monte toc alpine mountainside italy` (fallback `mountain slope`)
+3. The dam is still standing today, and you can walk up to it. Nearly two thousand people in the valley below did not survive. So how does a disaster this size leave the structure untouched?  
+   *footage:* `vajont dam gorge longarone italy` (fallback `alpine valley`)
+4. Because the dam was never the weak part. The mountain was, and they knew. A slide had already dropped eight hundred thousand cubic metres into the lake in 1960. The company's own model tests in 1962 showed a landslide wave could top the dam. By September 1963 the slope was creeping twenty-five centimetres a day.  
+   *footage:* `dolomites limestone slope cracks` (fallback `cracked rock`)
+5. The day before, it moved a metre. Every time they raised the lake the mountain moved faster, and they kept raising it. Courts treated it as human error rather than an act of nature, and in 1997 the company that had absorbed SADE was ordered to compensate the valley's towns.  
+   *footage:* `longarone valley memorial italy` (fallback `alpine memorial`)
+
+Sources:
+
+- [Vajont Dam - Wikipedia](https://en.wikipedia.org/wiki/Vajont_Dam)
+- [Vaiont Dam - Britannica](https://www.britannica.com/topic/Vaiont-Dam)
+- [October 9, 1963: Vajont - Scientific American](https://www.scientificamerican.com/blog/history-of-geology/october-9-1963-vajont/)
+- [Vajont Dam (Italy, 1963) - Association of State Dam Safety Officials case study](https://damfailures.org/case-study/vajont-dam-italy-1963)
+- [The Vajont landslide - Italian Civil Protection Department](https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/vajont-landslide/)
+
+Thumbnail: A narrow concrete arch dam wedged between steep grey alpine gorge walls, seen from below with the empty valley floor in front of it and a raw brown landslide scar covering the mountainside above.
+
+## Tue 2026-12-08 11:37 IST — Caral
+
+**Bags Of Woven Grass Hold Up This 5,000-Year-Old Pyramid**  
+`st-2026-12-08T0607Z-caral` · status `proposed`
+
+Caral sits in the Supe Valley 182 km north of Lima and was inhabited from roughly 2600 to 2000 BC, making it contemporaneous with Egypt's great pyramids and one of the oldest urban centres in the Americas. Its main temple (Templo Mayor) is 150 m by 110 m and 28 m high; the site covers more than 60 hectares (the same article elsewhere gives 150 ha for the urban complex). Builders filled loosely woven bags of shicra grass with stones and used them as fill inside the platform mounds; because the fibres are organic, radiocarbon dating of those bags produced the 2627 BC date that pushed American urbanism back by about a millennium, and Shady's team also noted the complete absence of ceramics. Wikipedia states that no indications of warfare, such as battlements, weapons or mutilated bodies, have been found. UNESCO inscribed the Sacred City of Caral-Supe in 2009. The claim to be the single oldest city in the Americas is contested by nearby sites such as Bandurria, so the narration avoids it.
+
+Editorial rationale:
+
+The brief's strongest early performer, 'Turf Cutters Keep Finding Ancient Butter In Irish Bogs' at 92.6 percent hook hold, shows a mundane everyday object carrying the hook, so this opens on woven grass bags rather than on the pyramid, the date or a superlative.
+
+Narration:
+
+1. Bags of woven grass are holding up this pyramid. Caral, in Peru's Supe Valley, about a hundred and eighty kilometres north of Lima. Thousands of mesh bags, each packed with stones, stacked inside the terraces as fill.  
+   *footage:* `caral peru supe valley` (fallback `desert valley`)
+2. The locals call them shicra. The main temple they hold up is a hundred and fifty metres long and twenty-eight metres high, and the city around it covers more than sixty hectares of desert: plazas, apartments, a sunken amphitheatre. Nineteen more temple complexes line the same valley.  
+   *footage:* `peruvian adobe pyramid terraces` (fallback `stone terraces`)
+3. Here is the part that stopped the archaeologists. Nobody at Caral made pottery. Not a single pot, anywhere in the city, so there was no ceramic style to date it by. How do you put an age on a city that left no pots?  
+   *footage:* `andean coastal desert excavation` (fallback `archaeological dig`)
+4. The bags. Stone cannot be radiocarbon dated, but dry grass can, so Ruth Shady's team dated the fibres the builders had carried the stones in. The dates came back around 2600 BC, about a thousand years older than anyone expected a city here to be.  
+   *footage:* `archaeology laboratory reed fibres` (fallback `woven reeds`)
+5. That makes Caral a working city of around three thousand people while Egypt was raising its first great pyramids. No weapons have been found there. No defensive walls either. UNESCO listed it in 2009, and the grass bags are still doing their job.  
+   *footage:* `caral pyramid peru sunrise` (fallback `andean ruins`)
+
+Sources:
+
+- [Caral - Wikipedia](https://en.wikipedia.org/wiki/Caral)
+- [First City in the New World? - Smithsonian Magazine](https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/)
+- [Is Caral, Peru, the Oldest City in the Americas? - Discover Magazine](https://www.discovermagazine.com/is-caral-peru-the-oldest-city-in-the-americas-42116)
+
+Thumbnail: A stepped earth-and-stone pyramid on a dry Peruvian coastal plain, with a cutaway view of stacked mesh bags of pale woven grass packed with river stones visible inside the terrace wall.
+
+## Tue 2026-12-08 16:37 IST — Turritopsis dohrnii
+
+**Starve This Jellyfish And It Starts Life Over**  
+`st-2026-12-08T1107Z-turritopsis-dohrnii` · status `proposed`
+
+Turritopsis dohrnii, named in 1883 after Anton Dohrn and first found in the Mediterranean, has an adult bell about 4.5 mm across. Starvation, physical damage, sudden temperature change or lower salinity make the medusa shrink, reabsorb its tentacles and settle as a cyst-like blob, which reorganises into a polyp, the species' earliest stage; the Natural History Museum puts that transition at roughly 24-36 hours. The mechanism is transdifferentiation, in which differentiated cells convert into other cell types. Wikipedia records that the life-cycle reversal was identified in the early 1990s after an Italian researcher accidentally left specimens to starve over a weekend, with Piraino et al. 1996 the main published report. Crucially, the reversal has not been observed in the natural habitat, and most individuals probably die as medusae from predation or disease, so 'biologically immortal' does not mean death-proof.
+
+Editorial rationale:
+
+Natural-wonder is the brief's best-converting story type at 73 percent of videos reaching 800 views, and the 141 percent Teotihuacan hook front-loads a physical impossibility, so this hook is an action the viewer can picture rather than the species name.
+
+Narration:
+
+1. Starve this jellyfish and it starts its life over. Turritopsis dohrnii, four and a half millimetres across, first found in the Mediterranean.  
+   *footage:* `mediterranean sea jellyfish underwater` (fallback `jellyfish drifting`)
+2. Damage it, chill it, or stop feeding it, and the bell shrinks. The tentacles get reabsorbed. It sinks to the seafloor as a blob.  
+   *footage:* `tiny jellyfish macro underwater` (fallback `plankton macro`)
+3. Within a day or two that blob is a polyp again, the stage it hatched from. So is it immortal?  
+   *footage:* `coral seafloor polyp macro` (fallback `seafloor rocks`)
+4. Biologists call the trick transdifferentiation: its adult cells convert directly into different cell types. Nobody found it on purpose. Starved specimens in a lab did it on their own.  
+   *footage:* `marine biology laboratory microscope` (fallback `lab microscope`)
+5. And in the open ocean it has never been watched doing this. Most get eaten or fall sick long before they need the reset. Biologically immortal, routinely killed anyway.  
+   *footage:* `deep mediterranean open water` (fallback `open ocean`)
+
+Sources:
+
+- [Turritopsis dohrnii - Wikipedia](https://en.wikipedia.org/wiki/Turritopsis_dohrnii)
+- [Immortal jellyfish: the secret to cheating death - Natural History Museum](https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html)
+- [The Immortal Jellyfish - American Museum of Natural History](https://www.amnh.org/explore/news-blogs/research-posts/the-immortal-jellyfish)
+
+Thumbnail: A macro shot of a translucent bell-shaped jellyfish a few millimetres across, glowing against deep blue water, with a faint ghosted second image of a tiny stalked polyp beside it.
+
+## Wed 2026-12-09 11:37 IST — Kansai International Airport
+
+**Japan Built An Airport That Won't Stop Sinking**  
+`st-2026-12-09T0607Z-kansai-international-airport` · status `proposed`
+
+Kansai International Airport opened on 4 September 1994 on a purpose-built island in Osaka Bay, originally planned at 4 km by 2.5 km. The seabed is soft Holocene clay, so about a million sand drains were installed to squeeze water out and consolidate it. Even so, subsidence overran the forecasts: the most optimistic prediction was 5.7 m and by 1999 the island had sunk 8.2 m, almost 50 percent more than predicted. The rate fell from 50 cm/year in 1994 to 7 cm/year in 2008, and operator figures reported in 2025 show the first island about 3.84 m lower than at opening with 2024 settlement of about 6 cm. Renzo Piano's 1.7 km Terminal 1 rests on adjustable columns that are extended by inserting thick metal plates at their bases, so the building can be re-levelled as the ground drops. Typhoon Jebi flooded the island on 4 September 2018, exactly 24 years after it opened; regular operations resumed on 1 October 2018.
+
+Editorial rationale:
+
+The brief's hook-watch cohort (Mount Nemrut 56.9 percent, Amber Room 60 percent) opens by describing a scene, while the 128-198 percent hooks state an ongoing impossibility, so this opens on an airport that is still sinking rather than on its 1994 opening.
+
+Narration:
+
+1. This airport sits on an island that keeps sinking. Kansai International, opened in Osaka Bay, September 1994.  
+   *footage:* `osaka bay artificial island airport` (fallback `coastal airport`)
+2. Engineers knew it would settle. The optimistic estimate: five point seven metres. By 1999 it had sunk eight point two.  
+   *footage:* `airport runway aerial japan` (fallback `runway aerial`)
+3. A million sand drains were driven into the seabed to squeeze water out of the clay. It still outpaced the maths. So why is the terminal level?  
+   *footage:* `seabed dredging construction barge` (fallback `dredging barge`)
+4. Because Renzo Piano's terminal stands on adjustable columns. When a corner drops, crews slide metal plates in at the base and jack the building level again.  
+   *footage:* `airport terminal steel columns` (fallback `terminal interior`)
+5. The sinking was never the failure. It was the design brief. The rate fell from fifty centimetres a year to seven, and the island is still settling, one shim at a time.  
+   *footage:* `osaka bay seawall japan` (fallback `sea wall`)
+
+Sources:
+
+- [Kansai International Airport - Wikipedia](https://en.wikipedia.org/wiki/Kansai_International_Airport)
+- [Japan's sinking airport: how much lower can Kansai International go? - South China Morning Post](https://www.scmp.com/week-asia/lifestyle-culture/article/3314436/japans-sinking-airport-how-much-lower-can-kansai-international-go)
+- [How to Save a Sinking Airport - Smithsonian / Air & Space](https://www.smithsonianmag.com/air-space-magazine/how-to-save-a-sinking-airport-180968985/)
+
+Thumbnail: An aerial view of a long rectangular man-made airport island in flat blue-grey sea, a single curved terminal roof along its spine, a slim bridge running to the mainland, seawalls clearly raised above the apron.
+
+## Wed 2026-12-09 16:37 IST — Dead Sea sinkholes
+
+**Thousands Of Sinkholes Are Eating The Dead Sea's Shore**  
+`st-2026-12-09T1107Z-dead-sea-sinkholes` · status `proposed`
+
+The Dead Sea's surface has fallen from 395 m below sea level in 1970 to 439 m below sea level by 2025, a rate of more than a metre a year, driven mainly by diversion of the Jordan River under Israel's National Water Carrier (completed 1964) and by mineral extraction; the river now contributes about one sixth of the sea's inflow. As the brine retreats, fresh groundwater that is undersaturated in salt moves into ground that was previously brine-saturated and dissolves a buried salt layer, forming cavities whose overlying sediments then collapse. Sinkhole counts have climbed from a little over 100 around 1990 to roughly 2,500 by 2009 (Geological Survey of Israel, with more than 80 percent of them since 2000) and to more than 6,000 in the Dead Sea basin in later studies. Damage includes rerouted sections of Route 90, lost date plantations, and the Ein Gedi hot springs, which closed in June 2021 and never reopened. The Red Sea-Dead Sea Water Conveyance project, proposed to slow the decline, has been scrapped.
+
+Editorial rationale:
+
+The brief's high-retention hooks, 'They Walled Off The Crater A Meteorite Left' at 97.1 percent and Thonis-Heracleion at 147 percent, both open on a concrete count or action, so this leads with thousands of sinkholes consuming a named shoreline and holds the mechanism to segment four.
+
+Narration:
+
+1. Thousands of sinkholes are eating the Dead Sea's shore. In 1990 geologists counted a little over a hundred of them. By 2009 the Geological Survey of Israel put the number near two and a half thousand, and later studies count more than six thousand across the basin.  
+   *footage:* `dead sea salt shoreline` (fallback `salt flats`)
+2. They open without warning. Some are a few metres wide, some swallow a road or a date plantation whole. Sections of Route 90 have been rerouted. The hot springs at Ein Gedi closed in 2021 and never reopened.  
+   *footage:* `dead sea sinkhole crater` (fallback `collapsed ground`)
+3. The obvious culprit would be the water itself. It is not. The Dead Sea is dropping more than a metre a year, and the holes keep appearing on ground the sea has already left behind.  
+   *footage:* `dead sea receding waterline` (fallback `dry lakebed`)
+4. Buried under that abandoned shoreline is a thick layer of salt, laid down when the sea was bigger. Salty brine sitting on it does nothing to it. Fresh groundwater does. As the sea retreats, that groundwater moves in, dissolves the salt layer and leaves caverns.  
+   *footage:* `dead sea salt crystals shore` (fallback `salt crust`)
+5. Then the roof falls in. And the reason the sea is retreating is upstream: the Jordan River was diverted in the 1960s and now supplies roughly a sixth of the inflow it once did. The sinkholes are not a mystery. They are a map of a sea that is being drained away.  
+   *footage:* `jordan river valley desert` (fallback `desert river`)
+
+Sources:
+
+- [Dead Sea - Wikipedia](https://en.wikipedia.org/wiki/Dead_Sea)
+- [Sinkholes in the receding Dead Sea shore - Phys.org](https://phys.org/news/2021-10-sinkholes-receding-dead-sea-shore.pdf)
+- [Sinkhole hazard above salt, Dead Sea shore - SERC, Carleton College](https://serc.carleton.edu/vignettes/collection/68517.html)
+- [As Dead Sea dries, its pit-pocked shores precipitate return to nature - Times of Israel](https://www.timesofisrael.com/as-dead-sea-dries-its-pit-pocked-shores-precipitate-return-to-nature/)
+
+Thumbnail: A cracked white salt-crusted shoreline pocked with dark collapsed craters, a broken strip of asphalt road running into one of them, pale turquoise water far off in the background under hazy desert light.
 
