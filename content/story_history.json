@@ -5012,6 +5012,30 @@
       "topic_subject": "Lake Hillier",
       "video_id": "R6BKn4MLAsA"
     },
+    "st-2026-12-02T0607Z-citicorp-center": {
+      "attempts": 1,
+      "history": [
+        {
+          "at": "2026-12-02T06:17:53Z",
+          "attempt": 1,
+          "note": "claimed by a run at 2026-12-02T06:17:53Z, 0.2h after its slot",
+          "status": "queued"
+        },
+        {
+          "at": "2026-12-02T06:25:51Z",
+          "attempt": 1,
+          "note": "published as ZMSafvgXIhs",
+          "status": "published"
+        }
+      ],
+      "published_at": "2026-12-02T06:25:51Z",
+      "slot": "2026-12-02T0607Z",
+      "status": "published",
+      "story_id": "st-2026-12-02T0607Z-citicorp-center",
+      "title": "A Student's Question Nearly Toppled A Manhattan Tower",
+      "topic_subject": "Citicorp Center",
+      "video_id": "ZMSafvgXIhs"
+    },
     "st-2026-12-02T0607Z-duga-radar": {
       "attempts": 0,
       "history": [

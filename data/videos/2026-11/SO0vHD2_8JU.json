@@ -45,8 +45,8 @@
     }
   },
   "latest_measurement": {
-    "measured_at": "2026-12-01T06:12:17Z",
-    "hours_after_upload": 447.0,
+    "measured_at": "2026-12-02T06:25:52Z",
+    "hours_after_upload": 471.3,
     "actual_views": 263,
     "likes": 7,
     "comment_count": 0,
@@ -567,6 +567,10 @@
     {
       "measured_at": "2026-12-01T06:12:17Z",
       "actual_views": 263
+    },
+    {
+      "measured_at": "2026-12-02T06:25:52Z",
+      "actual_views": 263
     }
   ],
   "comments": [],
@@ -745,6 +749,6 @@
     "available": true,
     "reason": null,
     "disabled": false,
-    "checked_at": "2026-12-01T06:12:17Z"
+    "checked_at": "2026-12-02T06:25:52Z"
   }
 }
