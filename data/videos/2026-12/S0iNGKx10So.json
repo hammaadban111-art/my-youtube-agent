@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "S0iNGKx10So",
+  "title": "Crack These New Zealand Boulders Open, They're Hollow",
+  "url": "https://youtube.com/watch?v=S0iNGKx10So",
+  "uploaded_at": "2026-12-02T11:11:59Z",
+  "topic_subject": "Moeraki Boulders",
+  "editorial": {},
+  "prediction": {
+    "predicted_views": 735,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 283,
+      "n_excluded_no_signal": 19,
+      "median_recent": 731.5,
+      "blended_baseline": 735,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 125,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 735,
+      "low": 228,
+      "high": 2371,
+      "band_factor": 3.2,
+      "text": "228-2,371",
+      "basis": "about 3x either way, from backtested error (283 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "Crack one of these boulders open and it is hollow inside. Koekohe Beach, on the Otago coast of New Zealand's South Island.",
+        "visual_query": "otago coast beach boulders",
+        "visual_fallback": "round stone boulders"
+      },
+      {
+        "narration": "Most are over a metre and a half across. Some reach 2.2 metres, round as cannonballs, half-buried in dark sand.",
+        "visual_query": "dark sand beach waves",
+        "visual_fallback": "wet sand shoreline"
+      },
+      {
+        "narration": "They are not sea-worn pebbles. Each one grew inside soft marine mud, the way a pearl grows inside a shell, only far slower.",
+        "visual_query": "grey marine mudstone cliff",
+        "visual_fallback": "eroding mud cliff"
+      },
+      {
+        "narration": "Calcite cemented mud into a ball for roughly four million years, while 10 to 50 metres of sediment piled up above it.",
+        "visual_query": "calcite crystal rock interior",
+        "visual_fallback": "crystal rock surface"
+      },
+      {
+        "narration": "Then cracks opened and filled with yellow calcite. The waves never shaped these boulders. They only dug them back out.",
+        "visual_query": "south island coastal erosion",
+        "visual_fallback": "waves eroding cliffs"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 107,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 3,
+    "subject": "Moeraki Boulders",
+    "article": "Moeraki Boulders",
+    "article_url": "https://en.wikipedia.org/wiki/Moeraki_Boulders",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "The Moeraki Boulders are septarian concretions whose larger examples have a hollow core lined with calcite crystals, on Koekohe Beach on the Otago coast of New Zealand's South Island.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "90% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "About two-thirds of the Moeraki Boulders are 1.5 to 2.2 m in diameter and the remaining third are 0.5 to 1.0 m.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "86% of the claim's wording appears in the reference article, including 4 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The Moeraki Boulders are concretions that formed inside the Paleocene mudstone of the Moeraki Formation rather than being shaped by wave action.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "80% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Modelling estimates the larger roughly 2 m boulders took about 4 to 5.5 million years to grow while 10 to 50 m of marine mud accumulated above them.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "75% of the claim's wording appears in the reference article, including 5 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The boulders' septarian cracks were later filled with brown and then yellow calcite spar, and coastal erosion exhumed them from the mudstone and concentrated them on the beach.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "94% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "Crack one of these boulders open and it is hollow inside.",
+        "stopping_power": 9,
+        "specificity": 8,
+        "open_loop": 10,
+        "no_context_required": 10,
+        "total": 37,
+        "why": "Leads on what is inside, which no photograph of the beach can show."
+      },
+      {
+        "text": "Giant stone spheres sit scattered along a New Zealand beach.",
+        "stopping_power": 8,
+        "specificity": 7,
+        "open_loop": 6,
+        "no_context_required": 10,
+        "total": 31,
+        "why": "Leads on the famous view, which is already a well-known image."
+      },
+      {
+        "text": "Each of these boulders took four million years to grow.",
+        "stopping_power": 7,
+        "specificity": 9,
+        "open_loop": 6,
+        "no_context_required": 8,
+        "total": 30,
+        "why": "Leads on the timescale, but 'grow' needs explaining before it startles."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "The hollow core is the one detail a viewer cannot already have seen, and it sets up the growth explanation the final segment delivers."
+    },
+    "opening_line": "Crack one of these boulders open and it is hollow inside."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 0 anchored query 'otago coast beach boulders' failed: NoRelevantResults: No Pexels results for 'otago coast beach boulders' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'round stone boulders'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'grey marine mudstone cliff' failed: NoRelevantResults: No Pexels results for 'grey marine mudstone cliff' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'eroding mud cliff'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'calcite crystal rock interior' failed: NoRelevantResults: No Pexels results for 'calcite crystal rock interior' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'crystal rock surface'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 4 anchored query 'south island coastal erosion' failed: NoRelevantResults: No Pexels results for 'south island coastal erosion' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'waves eroding cliffs'"
+    }
+  ],
+  "story_id": "st-2026-12-02T1107Z-moeraki-boulders",
+  "packet_id": "2026-11-25",
+  "sources": [
+    {
+      "title": "Moeraki Boulders - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moeraki_Boulders",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Moeraki Boulders: the giant marbles of New Zealand - Deposits Magazine",
+      "url": "https://depositsmag.com/2015/12/29/moeraki-boulders-giant-marbles-of-new-zealand-2/",
+      "type": "geology-magazine"
+    },
+    {
+      "title": "Moeraki Boulders - Te Ara, the Encyclopedia of New Zealand (NZ Government)",
+      "url": "https://www.teara.govt.nz/en/node/23990",
+      "type": "government-encyclopedia"
+    }
+  ]
+}

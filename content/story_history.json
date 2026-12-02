@@ -5051,6 +5051,30 @@
       "story_id": "st-2026-12-02T0607Z-duga-radar",
       "title": "Soviet Radio Tapping Jammed The World For Thirteen Years",
       "topic_subject": "Duga radar"
+    },
+    "st-2026-12-02T1107Z-moeraki-boulders": {
+      "attempts": 1,
+      "history": [
+        {
+          "at": "2026-12-02T11:07:49Z",
+          "attempt": 1,
+          "note": "claimed by a run at 2026-12-02T11:07:49Z, 0.0h after its slot",
+          "status": "queued"
+        },
+        {
+          "at": "2026-12-02T11:11:59Z",
+          "attempt": 1,
+          "note": "published as S0iNGKx10So",
+          "status": "published"
+        }
+      ],
+      "published_at": "2026-12-02T11:11:59Z",
+      "slot": "2026-12-02T1107Z",
+      "status": "published",
+      "story_id": "st-2026-12-02T1107Z-moeraki-boulders",
+      "title": "Crack These New Zealand Boulders Open, They're Hollow",
+      "topic_subject": "Moeraki Boulders",
+      "video_id": "S0iNGKx10So"
     }
   }
 }
