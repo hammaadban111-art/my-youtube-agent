@@ -39,21 +39,41 @@
     }
   },
   "measurement": {
-    "measured_at": null,
-    "hours_after_upload": null,
-    "actual_views": null,
-    "likes": null,
-    "comment_count": null
+    "measured_at": "2026-12-03T11:16:15Z",
+    "hours_after_upload": 5.1,
+    "actual_views": 618,
+    "likes": 32,
+    "comment_count": 1,
+    "retention": {
+      "available": false,
+      "reason": "Analytics returned no retention rows yet (too few views, or data not processed \u2014 usually needs ~24-48h)."
+    }
   },
   "latest_measurement": {
-    "measured_at": null,
-    "hours_after_upload": null,
-    "actual_views": null,
-    "likes": null,
-    "comment_count": null
+    "measured_at": "2026-12-03T11:16:15Z",
+    "hours_after_upload": 5.1,
+    "actual_views": 618,
+    "likes": 32,
+    "comment_count": 1,
+    "retention": {
+      "available": false,
+      "reason": "Analytics returned no retention rows yet (too few views, or data not processed \u2014 usually needs ~24-48h)."
+    }
   },
-  "measurement_history": [],
-  "comments": [],
+  "measurement_history": [
+    {
+      "measured_at": "2026-12-03T11:16:15Z",
+      "actual_views": 618
+    }
+  ],
+  "comments": [
+    {
+      "author": "@roundabout8787",
+      "text": "It's mighty pretty too",
+      "likes": 0,
+      "published_at": "2026-12-03T08:11:23Z"
+    }
+  ],
   "script": {
     "segments": [
       {
@@ -222,5 +242,11 @@
       "url": "https://en.wikipedia.org/wiki/Pando_(tree)",
       "type": "encyclopedia"
     }
-  ]
+  ],
+  "comments_status": {
+    "available": true,
+    "reason": null,
+    "disabled": false,
+    "checked_at": "2026-12-03T11:16:15Z"
+  }
 }
