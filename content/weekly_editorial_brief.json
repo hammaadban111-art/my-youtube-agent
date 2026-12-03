@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:56:32Z",
+  "generated_at": "2026-12-03T16:53:51Z",
   "purpose": "Required evidence input for the next weekly Claude Cowork story draft. It informs research and hook choices; it does not select or publish a story by itself.",
   "methodology": {
     "latest_views": "Directional mature-topic signal from each record's newest measurement; video ages differ, so do not compare it as a fixed-time forecast.",
@@ -9,20 +9,20 @@
     "no_signal": "Records at or below the channel's distribution-throttle threshold are excluded from rankings rather than called bad topics."
   },
   "channel_snapshot": {
-    "measured_records": 297,
+    "measured_records": 305,
     "fresh_measured_records": 74,
-    "stale_measurement_records": 223,
+    "stale_measurement_records": 231,
     "evidence_status": "fresh",
-    "usable_records": 73,
-    "excluded_no_signal_records": 1,
-    "comparable_early_records": 65,
-    "hook_retention_records": 68,
+    "usable_records": 74,
+    "excluded_no_signal_records": 0,
+    "comparable_early_records": 63,
+    "hook_retention_records": 69,
     "hook_evidence_records": 16,
     "hook_evidence_minimum": 4,
     "hook_evidence_sufficient": true,
-    "median_latest_views": 723,
-    "median_frozen_views": 445,
-    "median_hook_retention": 0.8245
+    "median_latest_views": 731.5,
+    "median_frozen_views": 484,
+    "median_hook_retention": 0.8182
   },
   "editorial_rules": [
     "Read this brief before researching or drafting any story.",
@@ -30,53 +30,53 @@
     "Use strong and weak hook examples for structure only when the brief says hook evidence is sufficient. They come from the top early-performance cohort above the throttle floor, not high-retention low-distribution clips.",
     "Use frozen_views for early-performance comparisons and latest_views only as directional mature evidence.",
     "Write ONLY these story types and set editorial.story_type on every new story: ancient-site = a physical ancient place, ruin, burial or found object (e.g. Sutton Hoo, Teotihuacan, bog butter); natural-wonder = a strange natural place, animal or scientific phenomenon (e.g. Lake Vostok, Lake Kaindy, pitch drop); engineering-disaster = a building feat, structure, wreck or industrial disaster (e.g. Tacoma Narrows, Thames Tunnel). Do not write a person's life, a crime, a disappearance or a hoax, or a military weapon, war or secret government project, or an undeciphered script, code, puzzle or forgery: since mid-October those got about half the views. The packet validator enforces this.",
-    "LENGTH TEST: every new story sets editorial.length_seconds to the string \"35\" or \"60\" as its slot dictates, and writes 105-125 narration words in total for 35s or 215-240 for 60s (same 5 segments; a 60s story has room for one more twist, not slower prose). Slots: 2026-11-29T0607Z=35, 2026-11-29T1107Z=60, 2026-11-30T0607Z=60, 2026-11-30T1107Z=35, 2026-12-01T0607Z=35, 2026-12-01T1107Z=60, 2026-12-02T0607Z=60, 2026-12-02T1107Z=35, 2026-12-03T0607Z=35, 2026-12-03T1107Z=60, 2026-12-04T0607Z=60, 2026-12-04T1107Z=35, 2026-12-05T0607Z=35, 2026-12-05T1107Z=60, 2026-12-06T0607Z=60, 2026-12-06T1107Z=35, 2026-12-07T0607Z=35, 2026-12-07T1107Z=60, 2026-12-08T0607Z=60, 2026-12-08T1107Z=35, 2026-12-09T0607Z=35, 2026-12-09T1107Z=60, 2026-12-10T0607Z=60, 2026-12-10T1107Z=35, 2026-12-11T0607Z=35, 2026-12-11T1107Z=60, 2026-12-12T0607Z=60, 2026-12-12T1107Z=35, 2026-12-13T0607Z=35, 2026-12-13T1107Z=60. The packet validator enforces this.",
+    "LENGTH TEST: every new story sets editorial.length_seconds to the string \"35\" or \"60\" as its slot dictates, and writes 105-125 narration words in total for 35s or 215-240 for 60s (same 5 segments; a 60s story has room for one more twist, not slower prose). Slots: 2026-12-03T0607Z=35, 2026-12-03T1107Z=60, 2026-12-04T0607Z=60, 2026-12-04T1107Z=35, 2026-12-05T0607Z=35, 2026-12-05T1107Z=60, 2026-12-06T0607Z=60, 2026-12-06T1107Z=35, 2026-12-07T0607Z=35, 2026-12-07T1107Z=60, 2026-12-08T0607Z=60, 2026-12-08T1107Z=35, 2026-12-09T0607Z=35, 2026-12-09T1107Z=60, 2026-12-10T0607Z=60, 2026-12-10T1107Z=35, 2026-12-11T0607Z=35, 2026-12-11T1107Z=60, 2026-12-12T0607Z=60, 2026-12-12T1107Z=35, 2026-12-13T0607Z=35, 2026-12-13T1107Z=60, 2026-12-14T0607Z=60, 2026-12-14T1107Z=35, 2026-12-15T0607Z=35, 2026-12-15T1107Z=60, 2026-12-16T0607Z=60, 2026-12-16T1107Z=35, 2026-12-17T0607Z=35, 2026-12-17T1107Z=60. The packet validator enforces this.",
     "If evidence_status is stale or none, do not call a pattern current; research broadly and wait for fresh measurements before making a performance claim."
   ],
   "strong_mature_examples": [
     {
-      "subject": "Teotihuacan",
-      "title": "Pools Of Liquid Mercury Sat Under This Mexican Pyramid",
-      "latest_views": 1245,
-      "frozen_views": 1048,
-      "frozen_hours_after_upload": 5,
-      "hook_retention": 1.4097,
-      "opening_line": "Pools of liquid mercury sat under a Mexican pyramid. Teotihuacan, north-east of Mexico City. Seventeen metres down, sealed for about eighteen centuries."
-    },
-    {
       "subject": "Kaali crater",
       "title": "They Walled Off The Crater A Meteorite Left",
-      "latest_views": 1217,
+      "latest_views": 1261,
       "frozen_views": 1096,
       "frozen_hours_after_upload": 6.1,
-      "hook_retention": 0.9708,
+      "hook_retention": 0.9634,
       "opening_line": "Iron Age islanders built a wall around a meteorite crater. Kaali, on Saaremaa, off the coast of Estonia."
+    },
+    {
+      "subject": "Teotihuacan",
+      "title": "Pools Of Liquid Mercury Sat Under This Mexican Pyramid",
+      "latest_views": 1250,
+      "frozen_views": 1048,
+      "frozen_hours_after_upload": 5,
+      "hook_retention": 1.4041,
+      "opening_line": "Pools of liquid mercury sat under a Mexican pyramid. Teotihuacan, north-east of Mexico City. Seventeen metres down, sealed for about eighteen centuries."
     },
     {
       "subject": "Bog butter",
       "title": "Turf Cutters Keep Finding Ancient Butter In Irish Bogs",
-      "latest_views": 1209,
+      "latest_views": 1212,
       "frozen_views": 1117,
       "frozen_hours_after_upload": 5,
-      "hook_retention": 0.9259,
+      "hook_retention": 0.9455,
       "opening_line": "Turf cutters keep digging butter out of Irish bogs. In 2011 two men near Tullamore hit a carved wooden vessel seven feet down."
     },
     {
       "subject": "Lake Kaindy",
       "title": "Kazakhstan Has A Forest That Stands Up Underwater",
-      "latest_views": 1198,
+      "latest_views": 1200,
       "frozen_views": 1023,
       "frozen_hours_after_upload": 15.5,
-      "hook_retention": 0.9911,
+      "hook_retention": 0.9893,
       "opening_line": "A spruce forest still stands upright underwater in Kazakhstan. Lake Kaindy, two thousand metres up in the Tian Shan, east of Almaty."
     },
     {
       "subject": "Hang Son Doong",
       "title": "A Man Found The World's Biggest Cave, Then Lost It",
-      "latest_views": 1164,
+      "latest_views": 1168,
       "frozen_views": 1082,
       "frozen_hours_after_upload": 7.7,
-      "hook_retention": 1.0,
+      "hook_retention": 1.2778,
       "opening_line": "A man found the world's biggest cave, then lost it. Ho Khanh was hunting agarwood in Vietnam in 1990 when wind and water came roaring out of a hole."
     }
   ],
@@ -84,10 +84,10 @@
     {
       "subject": "Bog butter",
       "title": "Turf Cutters Keep Finding Ancient Butter In Irish Bogs",
-      "latest_views": 1209,
+      "latest_views": 1212,
       "frozen_views": 1117,
       "frozen_hours_after_upload": 5,
-      "hook_retention": 0.9259,
+      "hook_retention": 0.9455,
       "opening_line": "Turf cutters keep digging butter out of Irish bogs. In 2011 two men near Tullamore hit a carved wooden vessel seven feet down."
     },
     {
@@ -102,25 +102,25 @@
     {
       "subject": "Kaali crater",
       "title": "They Walled Off The Crater A Meteorite Left",
-      "latest_views": 1217,
+      "latest_views": 1261,
       "frozen_views": 1096,
       "frozen_hours_after_upload": 6.1,
-      "hook_retention": 0.9708,
+      "hook_retention": 0.9634,
       "opening_line": "Iron Age islanders built a wall around a meteorite crater. Kaali, on Saaremaa, off the coast of Estonia."
     },
     {
       "subject": "Hang Son Doong",
       "title": "A Man Found The World's Biggest Cave, Then Lost It",
-      "latest_views": 1164,
+      "latest_views": 1168,
       "frozen_views": 1082,
       "frozen_hours_after_upload": 7.7,
-      "hook_retention": 1.0,
+      "hook_retention": 1.2778,
       "opening_line": "A man found the world's biggest cave, then lost it. Ho Khanh was hunting agarwood in Vietnam in 1990 when wind and water came roaring out of a hole."
     },
     {
       "subject": "Dighton Rock",
       "title": "Five Civilisations Got Credit For One Carved Rock",
-      "latest_views": 1104,
+      "latest_views": 1106,
       "frozen_views": 1069,
       "frozen_hours_after_upload": 10.5,
       "hook_retention": 0.9772,
@@ -129,13 +129,13 @@
   ],
   "strong_hook_examples": [
     {
-      "subject": "Indus script",
-      "title": "Five Symbols Nobody Can Read Are Worth $1 Million",
-      "latest_views": 983,
-      "frozen_views": 951,
-      "frozen_hours_after_upload": 7,
-      "hook_retention": 1.9799,
-      "opening_line": "A million dollars is on offer to read five symbols. January 2025. Tamil Nadu's chief minister put up the prize."
+      "subject": "Coral Castle",
+      "title": "Nine Tons Of Stone Swung On One Finger",
+      "latest_views": 1020,
+      "frozen_views": 1006,
+      "frozen_hours_after_upload": 5,
+      "hook_retention": 1.9137,
+      "opening_line": "A nine-ton gate turned at the push of one finger. Homestead, Florida. Edward Leedskalnin cut and raised every stone alone."
     },
     {
       "subject": "Operation Plumbbob",
@@ -158,10 +158,10 @@
     {
       "subject": "Teotihuacan",
       "title": "Pools Of Liquid Mercury Sat Under This Mexican Pyramid",
-      "latest_views": 1245,
+      "latest_views": 1250,
       "frozen_views": 1048,
       "frozen_hours_after_upload": 5,
-      "hook_retention": 1.4097,
+      "hook_retention": 1.4041,
       "opening_line": "Pools of liquid mercury sat under a Mexican pyramid. Teotihuacan, north-east of Mexico City. Seventeen metres down, sealed for about eighteen centuries."
     },
     {
@@ -194,13 +194,13 @@
       "opening_line": "Nazis stole an entire room, wall panels and all. Over six tonnes of carved amber, crated out of a palace near Leningrad in 1941."
     },
     {
-      "subject": "H. L. Hunley",
-      "title": "Divers Found This Submarine's Crew Still At Their Posts",
-      "latest_views": 1015,
-      "frozen_views": 929,
-      "frozen_hours_after_upload": 8,
-      "hook_retention": 0.787,
-      "opening_line": "Divers found the crew still seated at their stations. Eight men. Inside a Confederate submarine that had been missing on the seabed since 1864."
+      "subject": "Great Stork Derby",
+      "title": "One Toronto Will Started A Ten-Year Contest",
+      "latest_views": 1027,
+      "frozen_views": 960,
+      "frozen_hours_after_upload": 5.7,
+      "hook_retention": 0.6753,
+      "opening_line": "His will promised a fortune to Toronto's biggest family. Charles Vance Millar, a lawyer, financier and career prankster, died in 1926 and left the city a puzzle."
     },
     {
       "subject": "George Mallory",
@@ -223,13 +223,13 @@
   ],
   "early_performance_watchlist": [
     {
-      "subject": "Cicada 3301",
-      "title": "Someone Hid A Global Puzzle Hunt Inside One Image",
-      "latest_views": 56,
-      "frozen_views": 28,
-      "frozen_hours_after_upload": 8.5,
-      "hook_retention": 0.6364,
-      "opening_line": "One image on 4chan started a fourteen-year treasure hunt. January 4th, 2012. White text on a black square."
+      "subject": "Lake Hillier",
+      "title": "Put This Lake In A Jar And It Stays Pink",
+      "latest_views": 68,
+      "frozen_views": 3,
+      "frozen_hours_after_upload": 11.5,
+      "hook_retention": null,
+      "opening_line": "Scoop this lake into a jar and it stays pink. Lake Hillier, on Middle Island off Western Australia's south coast."
     },
     {
       "subject": "Wollemi pine",
@@ -237,7 +237,7 @@
       "latest_views": 121,
       "frozen_views": 39,
       "frozen_hours_after_upload": 8.2,
-      "hook_retention": 0.5789,
+      "hook_retention": 0.5641,
       "opening_line": "Every wild tree of this species is genetically identical. The Wollemi pine, in sandstone gorges a hundred and fifty kilometres from Sydney."
     },
     {
@@ -271,10 +271,10 @@
   "topic_category_tiebreaker": {
     "what_this_is": "Content-type ranking from the niche scan, shown beside how this channel's own videos performed in the same categories.",
     "how_to_use_it": "A TIE-BREAKER between two stories that are otherwise equally good, not a reason to pick a weak story in a strong category, and never a multiplier on a predicted view count. Where the niche ranking and our own median disagree, our own median is the more relevant number and neither is decisive.",
-    "classifier_coverage": 0.507,
+    "classifier_coverage": 0.514,
     "classifier_coverage_sufficient": false,
-    "classified_videos": 37,
-    "total_videos": 73,
+    "classified_videos": 38,
+    "total_videos": 74,
     "benchmark_captured_at": "2026-08-01",
     "ranking": []
   },
@@ -564,6 +564,14 @@
     "Great Stork Derby",
     "Hanging Temple",
     "Chocolate Hills",
+    "Coral Castle",
+    "Varna Necropolis",
+    "Nabta Playa",
+    "Lake Hillier",
+    "Citicorp Center",
+    "Moeraki Boulders",
+    "Pando",
+    "Serapeum of Saqqara",
     "Flannan Isles lighthouse",
     "Devil's Footprints"
   ]
