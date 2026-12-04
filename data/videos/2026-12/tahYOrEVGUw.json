@@ -39,21 +39,41 @@
     }
   },
   "measurement": {
-    "measured_at": null,
-    "hours_after_upload": null,
-    "actual_views": null,
-    "likes": null,
-    "comment_count": null
+    "measured_at": "2026-12-04T01:07:59Z",
+    "hours_after_upload": 13.9,
+    "actual_views": 773,
+    "likes": 14,
+    "comment_count": 2,
+    "retention": {
+      "available": false,
+      "reason": "Analytics returned no retention rows yet (too few views, or data not processed \u2014 usually needs ~24-48h)."
+    }
   },
   "latest_measurement": {
-    "measured_at": null,
-    "hours_after_upload": null,
-    "actual_views": null,
-    "likes": null,
-    "comment_count": null
+    "measured_at": "2026-12-04T01:07:59Z",
+    "hours_after_upload": 13.9,
+    "actual_views": 773,
+    "likes": 14,
+    "comment_count": 2,
+    "retention": {
+      "available": false,
+      "reason": "Analytics returned no retention rows yet (too few views, or data not processed \u2014 usually needs ~24-48h)."
+    }
   },
-  "measurement_history": [],
-  "comments": [],
+  "measurement_history": [
+    {
+      "measured_at": "2026-12-04T01:07:59Z",
+      "actual_views": 773
+    }
+  ],
+  "comments": [
+    {
+      "author": "@EfrenLaboy-n7x",
+      "text": "Lies and more lies the Egyptian didn't create anything stop promoting the lies",
+      "likes": 0,
+      "published_at": "2026-12-03T12:30:06Z"
+    }
+  ],
   "script": {
     "segments": [
       {
@@ -225,5 +245,11 @@
       "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara",
       "type": "encyclopedia"
     }
-  ]
+  ],
+  "comments_status": {
+    "available": true,
+    "reason": null,
+    "disabled": false,
+    "checked_at": "2026-12-04T01:07:59Z"
+  }
 }
