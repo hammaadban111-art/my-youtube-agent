@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "1jpUM0XUjsM",
+  "title": "Guests Stayed In This Hotel While It Was Lifted",
+  "url": "https://youtube.com/watch?v=1jpUM0XUjsM",
+  "uploaded_at": "2026-12-04T06:15:55Z",
+  "topic_subject": "Raising of Chicago",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "60",
+    "story_type": "engineering-disaster",
+    "length_seconds": "60"
+  },
+  "prediction": {
+    "predicted_views": 637,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 288,
+      "n_excluded_no_signal": 18,
+      "median_recent": 632.0,
+      "blended_baseline": 637,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 127,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 637,
+      "low": 198,
+      "high": 2054,
+      "band_factor": 3.2,
+      "text": "198-2,054",
+      "basis": "about 3x either way, from backtested error (288 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "Guests stayed in the hotel while it was lifted. Chicago, 1861, and the Tremont House was six storeys of brick. Five hundred men worked a thousand jackscrews together until the whole hotel stood six feet higher, and the front desk never closed.",
+        "visual_query": "nineteenth century chicago street",
+        "visual_fallback": "old city"
+      },
+      {
+        "narration": "One guest noticed the front steps getting steeper every day. Nobody told him why. The city had a problem that could not be fixed from above: central Chicago sat barely higher than Lake Michigan, so nothing drained and the water just sat there.",
+        "visual_query": "lake michigan shoreline chicago",
+        "visual_fallback": "lake shore"
+      },
+      {
+        "narration": "Standing water meant disease. Cholera swept through in 1854 and killed about six percent of everyone in the city. An engineer named Ellis Chesbrough drew up a sewer plan in 1856, and the sewers needed to run downhill. So how do you put a whole city uphill?",
+        "visual_query": "victorian brick sewer tunnel",
+        "visual_fallback": "brick tunnel"
+      },
+      {
+        "narration": "You jack it up and shovel dirt underneath. The first brick building went up on two hundred jackscrews in January 1858, six feet two inches, without a crack. In 1860 a whole block of Lake Street, three hundred and twenty feet of shopfronts, went up together.",
+        "visual_query": "chicago historic brick storefronts",
+        "visual_fallback": "brick buildings"
+      },
+      {
+        "narration": "Six hundred men, six thousand jackscrews, thirty-five thousand tons of brick, raised four feet eight inches over five days. Chicago did this to itself building by building through the 1850s and 60s, until the whole downtown stood above its own sewers.",
+        "visual_query": "chicago loop historic buildings",
+        "visual_fallback": "city downtown"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 219,
+    "duration_seconds": 60.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 60.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 1,
+    "subject": "Raising of Chicago",
+    "article": "Raising of Chicago",
+    "article_url": "https://en.wikipedia.org/wiki/Raising_of_Chicago",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "In 1861 about 500 men used 1,000 jackscrews to raise the six-storey Tremont House hotel six feet in Chicago while it stayed open, with guests inside, and one guest noticed the front steps growing steeper each day.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "69% of the claim's wording appears in the reference article, including 3 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Central Chicago sat barely above the Lake Michigan shoreline, so the ground drained poorly and standing water fed epidemics.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "67% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "A cholera outbreak in 1854 killed about six percent of Chicago's population, and the city adopted Ellis S. Chesbrough's citywide sewerage plan in 1856.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "93% of the claim's wording appears in the reference article, including 2 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The first brick building was raised in January 1858 on 200 jackscrews, about 6 feet 2 inches, without injury to the building, and in 1860 a 320-foot row of buildings on Lake Street was raised as one.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "Article: the first brick building was raised in January 1858 on 200 jackscrews about 6 ft 2 in 'without the slightest injury to the building'; the 1860 Lake Street lift covered a 320-foot row including hanging sidewalks.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://en.wikipedia.org/wiki/Raising_of_Chicago"
+      },
+      {
+        "claim": "The Lake Street lift used about 600 men and 6,000 jackscrews to raise an estimated 35,000 short tons by 4 feet 8 inches over five days.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "94% of the claim's wording appears in the reference article, including 5 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "Guests stayed in the hotel while it was lifted",
+        "stopping_power": 9,
+        "specificity": 8,
+        "open_loop": 9,
+        "no_context_required": 9,
+        "total": 35,
+        "why": "Leads on the absurd image of business as usual inside a moving building."
+      },
+      {
+        "text": "Six hundred men turned six thousand jackscrews at once",
+        "stopping_power": 8,
+        "specificity": 9,
+        "open_loop": 7,
+        "no_context_required": 7,
+        "total": 31,
+        "why": "Leads on the hardest number, but does not say what they were lifting."
+      },
+      {
+        "text": "Chicago picked its own downtown up out of the mud",
+        "stopping_power": 7,
+        "specificity": 6,
+        "open_loop": 8,
+        "no_context_required": 8,
+        "total": 29,
+        "why": "Leads on the scale, but sounds figurative until it is explained."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "It is specific, impossible-sounding and needs no context, and it holds open the question of why anyone would lift an occupied hotel."
+    },
+    "opening_line": "Guests stayed in the hotel while it was lifted."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'victorian brick sewer tunnel' failed: NoRelevantResults: No Pexels results for 'victorian brick sewer tunnel' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'brick tunnel'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'chicago historic brick storefronts' failed: NoRelevantResults: No Pexels results for 'chicago historic brick storefronts' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'brick buildings'"
+    }
+  ],
+  "story_id": "st-2026-12-04T0607Z-raising-of-chicago",
+  "packet_id": "2026-11-29",
+  "sources": [
+    {
+      "title": "Raising of Chicago - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Raising_of_Chicago",
+      "type": "encyclopedia"
+    }
+  ]
+}
