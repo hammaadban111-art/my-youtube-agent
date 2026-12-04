@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "UZGIlGKH5vg",
+  "title": "Nobody Has Found The Bottom Of This Mexican Hole",
+  "url": "https://youtube.com/watch?v=UZGIlGKH5vg",
+  "uploaded_at": "2026-12-04T11:11:16Z",
+  "topic_subject": "Taam Ja' Blue Hole",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "35",
+    "story_type": "natural-wonder",
+    "length_seconds": "35"
+  },
+  "prediction": {
+    "predicted_views": 637,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 288,
+      "n_excluded_no_signal": 18,
+      "median_recent": 632.0,
+      "blended_baseline": 637,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 127,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 637,
+      "low": 198,
+      "high": 2054,
+      "band_factor": 3.2,
+      "text": "198-2,054",
+      "basis": "about 3x either way, from backtested error (288 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "Scientists lowered a line into this hole and never hit bottom. Chetumal Bay, on Mexico's Caribbean coast.",
+        "visual_query": "caribbean blue hole aerial",
+        "visual_fallback": "turquoise sea"
+      },
+      {
+        "narration": "It is called Taam Ja', and it is a blue hole - a flooded shaft in the seabed with near-vertical walls.",
+        "visual_query": "underwater sinkhole steep walls",
+        "visual_fallback": "deep water"
+      },
+      {
+        "narration": "A 2023 echo-sounder survey put the floor at two hundred and seventy-four metres. How deep does it really run?",
+        "visual_query": "oceanographic research boat tropical",
+        "visual_fallback": "research vessel"
+      },
+      {
+        "narration": "Then a profiler went down on a longer cable. It reached four hundred and twenty-three metres below sea level. Still nothing underneath it.",
+        "visual_query": "yucatan coastal reef water",
+        "visual_fallback": "ocean depths"
+      },
+      {
+        "narration": "That makes Taam Ja' the deepest blue hole known on Earth. And that number is a floor, not a bottom - the cable ran out, the hole did not.",
+        "visual_query": "caribbean reef drop off",
+        "visual_fallback": "reef edge"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 109,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 2,
+    "subject": "Taam Ja' Blue Hole",
+    "article": "Taam Ja' Blue Hole",
+    "article_url": "https://en.wikipedia.org/wiki/Taam_Ja%27_Blue_Hole",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "A CTD profiler cast in the Taam Ja' Blue Hole reached 423.6 metres below sea level without reaching the bottom.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "The 2024 Frontiers paper reports the deepest CTD cast reached 423.6 mbsl and states the bottom was still not reached.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1387235/full"
+      },
+      {
+        "claim": "Taam Ja' is a blue hole in the central part of Chetumal Bay, Mexico, with near-vertical walls.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "The paper places the casts in the central part of Chetumal Bay, Mexico; the blue hole is described with near-vertical walls.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1387235/full"
+      },
+      {
+        "claim": "Echo-sounder mapping reported in 2023 put Taam Ja's maximum depth at 274.4 metres below sea level.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "The paper cites earlier echo-sounder mapping (Alcerreca-Huerta et al., 2023) giving a maximum of 274.4 mbsl, with earlier CTD measurements capped near 200 mbsl. Narration attributes the 274 m figure to the 2023 survey, which is the echo-sounder result.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1387235/full"
+      },
+      {
+        "claim": "The deepest cast, made on 13 December 2023 with a Valeport SWiFT CTD profiler, reached 423.6 metres below sea level and still did not reach the bottom.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "The paper gives 423.6 mbsl on 13 December 2023 (and 416.0 mbsl on 6 December 2023) with a Valeport SWiFT CTD profiler, bottom not reached. Narration says 'then a profiler went down on a longer cable' rather than naming a year, because the deepest cast was made in December 2023 and published in 2024.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1387235/full"
+      },
+      {
+        "claim": "Taam Ja' is the deepest known blue hole in the world, and its full depth is still unmeasured because the instrument reached its limit rather than the floor.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "The paper establishes Taam Ja' as the deepest known blue hole globally with no bottom reached; Live Science reports the profiler could operate only to about 500 m and may have drifted or struck a ledge.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://www.livescience.com/planet-earth/geology/deepest-blue-hole-in-the-world-discovered-with-hidden-caves-and-tunnels-believed-to-be-inside"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "Scientists lowered a line into this hole and never hit bottom",
+        "stopping_power": 9,
+        "specificity": 8,
+        "open_loop": 10,
+        "no_context_required": 9,
+        "total": 36,
+        "why": "Leads on a failed measurement, which is a stronger open loop than the record."
+      },
+      {
+        "text": "This Mexican sinkhole is deeper than anyone can measure",
+        "stopping_power": 7,
+        "specificity": 6,
+        "open_loop": 8,
+        "no_context_required": 8,
+        "total": 29,
+        "why": "Leads on the record, but 'deeper than anyone can measure' sounds like hyperbole."
+      },
+      {
+        "text": "Four hundred metres down, there was still no floor",
+        "stopping_power": 8,
+        "specificity": 9,
+        "open_loop": 8,
+        "no_context_required": 7,
+        "total": 32,
+        "why": "Leads on the number, but needs a beat of setup to know what is being measured."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "The failed sounding is the single strangest fact available and it holds the loop open to the last line, where the cable runs out instead of the hole."
+    },
+    "opening_line": "Scientists lowered a line into this hole and never hit bottom."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 1 anchored query 'underwater sinkhole steep walls' failed: NoRelevantResults: No Pexels results for 'underwater sinkhole steep walls' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'deep water'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'yucatan coastal reef water' failed: NoRelevantResults: No Pexels results for 'yucatan coastal reef water' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'ocean depths'"
+    }
+  ],
+  "story_id": "st-2026-12-04T1107Z-taam-ja-blue",
+  "packet_id": "2026-11-29",
+  "sources": [
+    {
+      "title": "Taam Ja' Blue Hole: morphology and water column structure - Frontiers in Marine Science (2024)",
+      "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1387235/full",
+      "type": "peer-reviewed-journal"
+    },
+    {
+      "title": "Deepest blue hole in the world discovered, with hidden caves and tunnels believed to be inside - Live Science",
+      "url": "https://www.livescience.com/planet-earth/geology/deepest-blue-hole-in-the-world-discovered-with-hidden-caves-and-tunnels-believed-to-be-inside",
+      "type": "science-journalism"
+    }
+  ]
+}
