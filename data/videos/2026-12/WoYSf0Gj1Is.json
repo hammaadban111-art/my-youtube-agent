@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "WoYSf0Gj1Is",
+  "title": "Workers Digging A Cistern Broke Into A Neolithic Tomb",
+  "url": "https://youtube.com/watch?v=WoYSf0Gj1Is",
+  "uploaded_at": "2026-12-05T06:13:11Z",
+  "topic_subject": "Hal Saflieni Hypogeum",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "35",
+    "story_type": "ancient-site",
+    "length_seconds": "35"
+  },
+  "prediction": {
+    "predicted_views": 636,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 290,
+      "n_excluded_no_signal": 18,
+      "median_recent": 632.0,
+      "blended_baseline": 636,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 128,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 636,
+      "low": 197,
+      "high": 2051,
+      "band_factor": 3.2,
+      "text": "197-2,051",
+      "basis": "about 3x either way, from backtested error (290 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "Workers digging a cistern broke through a five-thousand-year-old roof. Paola, Malta, 1902. Under the street: three stacked floors cut down into soft limestone.",
+        "visual_query": "malta limestone underground chamber",
+        "visual_fallback": "stone chamber"
+      },
+      {
+        "narration": "Doorways, lintels and steps, cut straight out of the bedrock. Red ochre spirals and honeycombs still cover the ceilings.",
+        "visual_query": "red ochre cave ceiling",
+        "visual_fallback": "painted ceiling"
+      },
+      {
+        "narration": "Excavators estimated the bones of about seven thousand people down there. One chamber faces the winter solstice. Another does something no other room does.",
+        "visual_query": "neolithic malta temple ruins",
+        "visual_fallback": "ancient stone"
+      },
+      {
+        "narration": "Speak in the Oracle Room and your voice comes back amplified, rolling round the rock. So was it built to do that?",
+        "visual_query": "carved rock chamber niche",
+        "visual_fallback": "rock cavity"
+      },
+      {
+        "narration": "Nobody can prove intent. What is certain is that this was a burial place, used for fifteen centuries, and it is so fragile that Malta now lets only eighty visitors in a day.",
+        "visual_query": "malta heritage site entrance",
+        "visual_fallback": "stone doorway"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 121,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 1,
+    "subject": "Hal Saflieni Hypogeum",
+    "article": "\u0126al Saflieni Hypogeum",
+    "article_url": "https://en.wikipedia.org/wiki/%C4%A6al_Saflieni_Hypogeum",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "The Hal Saflieni Hypogeum in Paola, Malta, was found in 1902 when workers cutting cisterns broke through its roof, and it has three superimposed levels.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "100% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The hypogeum is cut into soft globigerina limestone, with ceiling patterns of spirals, spots and honeycombs painted in red ochre.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "100% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "An estimated 7,000 individuals were buried in the hypogeum, and its middle-level 'Holy of Holies' chamber is oriented toward the winter solstice.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "100% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The hypogeum's Oracle Room produces a powerful acoustic resonance from vocalisations.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "75% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The hypogeum's earliest remains date to about 4000 BC and use ended about 2500 BC, and entry is now limited to 80 people per day.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "77% of the claim's wording appears in the reference article, including 3 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "Workers digging a cistern broke through a five-thousand-year-old roof",
+        "stopping_power": 9,
+        "specificity": 9,
+        "open_loop": 9,
+        "no_context_required": 9,
+        "total": 36,
+        "why": "Leads on the accident, which is concrete, dated and instantly understood."
+      },
+      {
+        "text": "Seven thousand people were buried under this Maltese street",
+        "stopping_power": 8,
+        "specificity": 8,
+        "open_loop": 8,
+        "no_context_required": 8,
+        "total": 32,
+        "why": "Leads on the body count, but the number needs the site explained first."
+      },
+      {
+        "text": "Speak in this room and your voice comes back wrong",
+        "stopping_power": 8,
+        "specificity": 6,
+        "open_loop": 9,
+        "no_context_required": 7,
+        "total": 30,
+        "why": "Leads on the acoustics, which is better saved as the escalation."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "It opens on a datable physical accident that lands with no setup, and it keeps the acoustics in reserve for the second jolt."
+    },
+    "opening_line": "Workers digging a cistern broke through a five-thousand-year-old roof."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 0 anchored query 'malta limestone underground chamber' failed: NoRelevantResults: No Pexels results for 'malta limestone underground chamber' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'stone chamber'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 1 anchored query 'red ochre cave ceiling' failed: NoRelevantResults: No Pexels results for 'red ochre cave ceiling' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'painted ceiling'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'carved rock chamber niche' failed: NoRelevantResults: No Pexels results for 'carved rock chamber niche' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'rock cavity'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 4 anchored query 'malta heritage site entrance' failed: NoRelevantResults: No Pexels results for 'malta heritage site entrance' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'stone doorway'"
+    }
+  ],
+  "story_id": "st-2026-12-05T0607Z-hal-saflieni-hypogeum",
+  "packet_id": "2026-11-29",
+  "sources": [
+    {
+      "title": "Hal Saflieni Hypogeum - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/%C4%A6al_Saflieni_Hypogeum",
+      "type": "encyclopedia"
+    }
+  ]
+}
