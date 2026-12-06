@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "BiaNb4UpuF8",
+  "title": "Acid Pools Boil Where Ethiopia Drops Below Sea Level",
+  "url": "https://youtube.com/watch?v=BiaNb4UpuF8",
+  "uploaded_at": "2026-12-06T11:14:22Z",
+  "topic_subject": "Danakil Depression",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "35",
+    "story_type": "natural-wonder",
+    "length_seconds": "35"
+  },
+  "prediction": {
+    "predicted_views": 636,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 292,
+      "n_excluded_no_signal": 18,
+      "median_recent": 632.0,
+      "blended_baseline": 636,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 129,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 636,
+      "low": 197,
+      "high": 2051,
+      "band_factor": 3.2,
+      "text": "197-2,051",
+      "basis": "about 3x either way, from backtested error (292 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "Acid pools boil where Ethiopia drops below sea level. The Danakil Depression, about a hundred and twenty-five metres down, two hundred kilometres long.",
+        "visual_query": "ethiopian salt flat desert",
+        "visual_fallback": "salt desert"
+      },
+      {
+        "narration": "By year-round average temperature this is the hottest place on Earth. Dallol's records from the sixties put the average near thirty-five degrees Celsius.",
+        "visual_query": "afar depression heat haze",
+        "visual_fallback": "desert heat"
+      },
+      {
+        "narration": "Dallol is a salt volcano. Its springs rise hot, acidic and iron-rich, drying into yellow and green crusts. Could anything live in that?",
+        "visual_query": "dallol yellow sulphur pools",
+        "visual_fallback": "mineral pools"
+      },
+      {
+        "narration": "One pond nearby, Gaet'ale, is forty-three percent salt - the saltiest water on the planet. Locals say an earthquake in 2005 switched it back on.",
+        "visual_query": "hypersaline pond ethiopia afar",
+        "visual_fallback": "salt pond"
+      },
+      {
+        "narration": "Yes, mostly. Researchers found microbes in most of Dallol's ponds - but not at the hot chimneys where the fluid breaks the surface. Even here, life has a limit.",
+        "visual_query": "afar volcanic crater ethiopia",
+        "visual_fallback": "volcanic terrain"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 123,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 2,
+    "subject": "Danakil Depression",
+    "article": "Danakil Depression",
+    "article_url": "https://en.wikipedia.org/wiki/Danakil_Depression",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "The Danakil Depression spans about 200 by 50 km across Ethiopia's Afar Region and Eritrea and lies about 125 m below sea level.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "92% of the claim's wording appears in the reference article, including 3 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The Danakil Depression is the hottest place on Earth in terms of year-round average temperatures, and Dallol's recorded average for 1960-1966 was about 34.6 degrees Celsius.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "Danakil Depression article calls it the hottest place on Earth in terms of year-round average temperatures but gives no number; the Dallol article reports an average of 34.6 degrees Celsius for 1960-1966. Narration says 'near thirty-five degrees', which matches 34.6 without overstating it.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://en.wikipedia.org/wiki/Dallol_(town)"
+      },
+      {
+        "claim": "Dallol is a salt volcano whose fluids are extremely acidic, salty and hot, and oxidation, iron complexation and evaporation create complex coloured structures.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "94% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Gaet'ale Pond in the Danakil Depression has a salinity of 43 percent, the saltiest water body on Earth, and local residents reported it reactivated after a January 2005 earthquake.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "83% of the claim's wording appears in the reference article, including 2 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Researchers found microorganisms in most of Dallol's ponds but not in the immediate proximity of the hot chimneys where the fluids reach the surface.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "94% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "Acid pools boil where Ethiopia drops below sea level",
+        "stopping_power": 9,
+        "specificity": 8,
+        "open_loop": 8,
+        "no_context_required": 9,
+        "total": 34,
+        "why": "Leads on the physical scene and the below-sea-level fact in one line."
+      },
+      {
+        "text": "This is the hottest place on Earth all year round",
+        "stopping_power": 7,
+        "specificity": 6,
+        "open_loop": 7,
+        "no_context_required": 9,
+        "total": 29,
+        "why": "Instantly understood, but superlatives alone are weak open loops."
+      },
+      {
+        "text": "The saltiest water on the planet sits in Ethiopia",
+        "stopping_power": 7,
+        "specificity": 8,
+        "open_loop": 7,
+        "no_context_required": 8,
+        "total": 30,
+        "why": "Specific and checkable, but it closes rather than opens a question."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "It puts a strange physical image and a geographical impossibility in the same nine words, and it opens the question the final segment answers about life."
+    },
+    "opening_line": "Acid pools boil where Ethiopia drops below sea level."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 1 anchored query 'afar depression heat haze' failed: NoRelevantResults: No Pexels results for 'afar depression heat haze' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'desert heat'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'dallol yellow sulphur pools' failed: NoRelevantResults: No Pexels results for 'dallol yellow sulphur pools' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'mineral pools'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'hypersaline pond ethiopia afar' failed: NoRelevantResults: No Pexels results for 'hypersaline pond ethiopia afar' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'salt pond'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 4 anchored query 'afar volcanic crater ethiopia' failed: NoRelevantResults: No Pexels results for 'afar volcanic crater ethiopia' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'volcanic terrain'"
+    }
+  ],
+  "story_id": "st-2026-12-06T1107Z-danakil-depression",
+  "packet_id": "2026-11-29",
+  "sources": [
+    {
+      "title": "Danakil Depression - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Danakil_Depression",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Dallol (town) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dallol_(town)",
+      "type": "encyclopedia"
+    }
+  ]
+}
