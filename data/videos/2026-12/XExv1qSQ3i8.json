@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "XExv1qSQ3i8",
+  "title": "Bolivia's Stone Walls Were Locked With Poured Metal",
+  "url": "https://youtube.com/watch?v=XExv1qSQ3i8",
+  "uploaded_at": "2026-12-06T06:15:07Z",
+  "topic_subject": "Pumapunku",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "60",
+    "story_type": "ancient-site",
+    "length_seconds": "60"
+  },
+  "prediction": {
+    "predicted_views": 636,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 292,
+      "n_excluded_no_signal": 18,
+      "median_recent": 632.0,
+      "blended_baseline": 636,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 129,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 636,
+      "low": 197,
+      "high": 2051,
+      "band_factor": 3.2,
+      "text": "197-2,051",
+      "basis": "about 3x either way, from backtested error (292 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "These Bolivian stones were locked together with poured metal. Pumapunku, part of Tiwanaku, nearly four thousand metres up on the altiplano. Flat grey andesite blocks, cut with sharp right angles inside and faces that sit flush against each other. Some are carved into an H.",
+        "visual_query": "bolivian altiplano stone ruins",
+        "visual_fallback": "stone ruins"
+      },
+      {
+        "narration": "The biggest slab here is red sandstone: about seven point eight metres long and roughly a hundred and thirty tonnes. That stone came from a quarry around ten kilometres away, hauled up a steep incline. No wheels, no draft animal bigger than a llama.",
+        "visual_query": "red sandstone quarry andes",
+        "visual_fallback": "quarry stone"
+      },
+      {
+        "narration": "The andesite is stranger. It came from the Copacabana Peninsula, about ninety kilometres off, across Lake Titicaca. And then there are the cramps. Cut into the joints between blocks are slots shaped like an I, and they were filled with metal. Who pours metal into a stone wall?",
+        "visual_query": "lake titicaca shoreline bolivia",
+        "visual_fallback": "mountain lake"
+      },
+      {
+        "narration": "Analysis of those cramps found a copper-arsenic-nickel bronze. At Pumapunku's south canal they were not slotted in cold - they were cast in place, molten, poured into the carved channel so the metal took the shape of both stones at once.",
+        "visual_query": "tiwanaku carved stone blocks",
+        "visual_fallback": "carved stone"
+      },
+      {
+        "narration": "Radiocarbon from the base of the mound dates the build to around 536 to 600 AD. So this is late antiquity engineering, by people who could smelt an alloy and cast it on site. And they never finished it - Pumapunku looks abandoned mid-build, then quarried for its own stone.",
+        "visual_query": "tiwanaku bolivia archaeological site",
+        "visual_fallback": "andes ruins"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 228,
+    "duration_seconds": 60.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 60.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 1,
+    "subject": "Pumapunku",
+    "article": "Pumapunku",
+    "article_url": "https://en.wikipedia.org/wiki/Pumapunku",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "Pumapunku is part of the Tiwanaku site in Bolivia at about 3,850 metres elevation, with finely cut andesite blocks including H-blocks with flush joints and sharp 90-degree interior angles.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "Article: near Tiwanaku, La Paz, Bolivia at 3,850 m (12,630 ft); stones finely cut with flush joints, sharp 90-degree interior angles; H-blocks interconnected with other andesite blocks to form blind miniature gateways.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://en.wikipedia.org/wiki/Pumapunku"
+      },
+      {
+        "claim": "Pumapunku's largest block is red sandstone, about 7.81 m long and an estimated 131 tonnes, quarried about 10 km away near Lake Titicaca and hauled up a steep incline.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "88% of the claim's wording appears in the reference article, including 4 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Pumapunku's smaller andesite blocks came from the Copacabana Peninsula about 90 km away across Lake Titicaca, and I-shaped architectural cramps were set into the joints between blocks.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "84% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The cramps are a copper-arsenic-nickel bronze alloy, and at Pumapunku's south canal they were cast in place rather than cold-hammered from ingots.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "Article: the cramps are a copper-arsenic-nickel (ternary Cu-As-Ni) bronze alloy; at Pumapunku they were cast in place in the south canal, whereas at the Akapana canal they were cold-hammered from ingots. Narration limits the cast-in-place claim to Pumapunku's south canal.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://en.wikipedia.org/wiki/Pumapunku"
+      },
+      {
+        "claim": "Radiocarbon dating of the deepest mound-fill layer gives a calibrated date of AD 536-600 for initial construction, and Pumapunku appears to have been abandoned before completion and later quarried for building stone and railroad ballast.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "78% of the claim's wording appears in the reference article, including 2 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "These Bolivian stones were locked together with poured metal",
+        "stopping_power": 9,
+        "specificity": 8,
+        "open_loop": 9,
+        "no_context_required": 9,
+        "total": 35,
+        "why": "Leads on the cast-in-place cramps, the one detail nobody expects from AD 500."
+      },
+      {
+        "text": "A hundred-and-thirty-tonne slab sits four kilometres up",
+        "stopping_power": 7,
+        "specificity": 9,
+        "open_loop": 7,
+        "no_context_required": 7,
+        "total": 30,
+        "why": "Leads on weight and altitude, but reads as two statistics stacked."
+      },
+      {
+        "text": "This ruin was quarried for railway ballast",
+        "stopping_power": 6,
+        "specificity": 8,
+        "open_loop": 7,
+        "no_context_required": 6,
+        "total": 27,
+        "why": "Leads on the indignity of its fate, which works better as the closing turn."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "Molten metal inside a stone wall is the most counterintuitive fact in the story and it sets up the alloy analysis as the payoff."
+    },
+    "opening_line": "These Bolivian stones were locked together with poured metal."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 1 anchored query 'red sandstone quarry andes' failed: NoRelevantResults: No Pexels results for 'red sandstone quarry andes' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'quarry stone'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'lake titicaca shoreline bolivia' failed: NoRelevantResults: No Pexels results for 'lake titicaca shoreline bolivia' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'mountain lake'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'tiwanaku carved stone blocks' failed: NoRelevantResults: No Pexels results for 'tiwanaku carved stone blocks' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'carved stone'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 4 anchored query 'tiwanaku bolivia archaeological site' failed: NoRelevantResults: No Pexels results for 'tiwanaku bolivia archaeological site' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'andes ruins'"
+    }
+  ],
+  "story_id": "st-2026-12-06T0607Z-pumapunku",
+  "packet_id": "2026-11-29",
+  "sources": [
+    {
+      "title": "Pumapunku - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pumapunku",
+      "type": "encyclopedia"
+    }
+  ]
+}
