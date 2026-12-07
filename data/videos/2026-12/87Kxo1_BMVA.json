@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "87Kxo1_BMVA",
+  "title": "Italy's Tallest Dam Survived The Wave That Went Over It",
+  "url": "https://youtube.com/watch?v=87Kxo1_BMVA",
+  "uploaded_at": "2026-12-07T11:13:27Z",
+  "topic_subject": "Vajont Dam",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "60",
+    "story_type": "engineering-disaster",
+    "length_seconds": "60"
+  },
+  "prediction": {
+    "predicted_views": 628,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 294,
+      "n_excluded_no_signal": 18,
+      "median_recent": 623.5,
+      "blended_baseline": 628,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 130,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 628,
+      "low": 195,
+      "high": 2025,
+      "band_factor": 3.2,
+      "text": "195-2,025",
+      "basis": "about 3x either way, from backtested error (294 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "A mountain fell into this reservoir and the dam held. Vajont, in the Italian Alps, north of Venice. Two hundred and sixty-two metres of curved concrete, one of the tallest dams ever built, and on the night of the ninth of October 1963 it barely got scratched.",
+        "visual_query": "vajont dam italian alps",
+        "visual_fallback": "concrete dam"
+      },
+      {
+        "narration": "What fell was a slab of Monte Toc about two kilometres long. It dropped into the lake in under a minute and shoved the water out. Fifty million cubic metres of it went clean over the crest of the dam.",
+        "visual_query": "monte toc alpine mountainside italy",
+        "visual_fallback": "mountain slope"
+      },
+      {
+        "narration": "The dam is still standing today, and you can walk up to it. Nearly two thousand people in the valley below did not survive. So how does a disaster this size leave the structure untouched?",
+        "visual_query": "vajont dam gorge longarone italy",
+        "visual_fallback": "alpine valley"
+      },
+      {
+        "narration": "Because the dam was never the weak part. The mountain was, and they knew. A slide had already dropped eight hundred thousand cubic metres into the lake in 1960. The company's own model tests in 1962 showed a landslide wave could top the dam. By September 1963 the slope was creeping twenty-five centimetres a day.",
+        "visual_query": "dolomites limestone slope cracks",
+        "visual_fallback": "cracked rock"
+      },
+      {
+        "narration": "The day before, it moved a metre. Every time they raised the lake the mountain moved faster, and they kept raising it. Courts treated it as human error rather than an act of nature, and in 1997 the company that had absorbed SADE was ordered to compensate the valley's towns.",
+        "visual_query": "longarone valley memorial italy",
+        "visual_fallback": "alpine memorial"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 227,
+    "duration_seconds": 60.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 60.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 5,
+    "subject": "Vajont Dam",
+    "article": "Vajont Dam",
+    "article_url": "https://en.wikipedia.org/wiki/Vajont_Dam",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "The Vajont Dam is a 262 m concrete arch dam that was largely undamaged by the landslide and overtopping wave of 9 October 1963.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "Wikipedia: 262 m double-curvature arch dam, disaster 9 October 1963 at 22:39 CET, 'the dam was largely undamaged' with about a metre of masonry washed off the top. Britannica independently states the dam itself was largely unaffected by the landslide and resulting wave. Sources differ on whether it was the tallest in the world at the time, so narration says 'one of the tallest dams ever built'.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://www.britannica.com/topic/Vaiont-Dam"
+      },
+      {
+        "claim": "A slab of Monte Toc roughly 2 km long slid into the reservoir and about 50 million cubic metres of water overtopped the dam crest.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "Wikipedia: a slab roughly 2 km long off the northern flank of Monte Toc, and about 50 million cubic metres of water overtopped the dam; the 50 million figure is repeated by the dam-safety case study. Narration deliberately omits the landslide volume (260 million cubic metres, Wikipedia only) and the wave height, which sources put anywhere between 150 m and 250 m.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://en.wikipedia.org/wiki/Vajont_Dam"
+      },
+      {
+        "claim": "The dam still stands, and the official death toll in the valley below was 1,917.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "Wikipedia and the Italian Civil Protection Department give the official figure of 1,917; Britannica and History.com round to about 2,000, and about 400 people were never found. Narration says 'nearly two thousand' to cover the range. The dam still stands and is open to visitors.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/vajont-landslide/"
+      },
+      {
+        "claim": "A landslide of about 800,000 cubic metres fell into the lake in November 1960, SADE's own 1962 model tests showed a landslide wave could overtop the dam, and by September 1963 the slope was creeping about 25 cm a day.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "81% of the claim's wording appears in the reference article, including 5 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The slope moved about a metre in the day before the collapse, the slide tracked the raising of the reservoir, and in 1997 Montedison, which had acquired SADE, was ordered to compensate the affected municipalities.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "Wikipedia: movement measured at 1 m the day before the slide; the 1960 slide and the 1963 acceleration both followed raising of the reservoir level; in 1997 Montedison, which had acquired SADE, was ordered to compensate the affected municipalities. SADE and ENEL engineers were tried for manslaughter, and a 2021 Journal of Mountain Science review concludes the disaster cannot be attributed simply to the landslide, which is the basis for 'human error rather than an act of nature'.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://en.wikipedia.org/wiki/Vajont_Dam"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "A mountain fell into this reservoir and the dam held",
+        "stopping_power": 9,
+        "specificity": 9,
+        "open_loop": 9,
+        "no_context_required": 9,
+        "total": 36,
+        "why": "A contradiction in ten words: the disaster happened and the structure is fine."
+      },
+      {
+        "text": "Engineers watched this mountain slide a metre a day",
+        "stopping_power": 8,
+        "specificity": 9,
+        "open_loop": 8,
+        "no_context_required": 7,
+        "total": 32,
+        "why": "Leads on the foreknowledge, which is the moral centre of the story."
+      },
+      {
+        "text": "The dam is still there. The town is not",
+        "stopping_power": 8,
+        "specificity": 6,
+        "open_loop": 8,
+        "no_context_required": 7,
+        "total": 29,
+        "why": "Punchy but vague about what actually happened."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "It is the only candidate that is both concrete and self-contradicting, so the viewer has to keep watching to find out how both halves can be true, and the answer lands in the final segment."
+    },
+    "opening_line": "A mountain fell into this reservoir and the dam held."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'vajont dam gorge longarone italy' failed: NoRelevantResults: No Pexels results for 'vajont dam gorge longarone italy' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'alpine valley'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'dolomites limestone slope cracks' failed: NoRelevantResults: No Pexels results for 'dolomites limestone slope cracks' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'cracked rock'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 4 anchored query 'longarone valley memorial italy' failed: NoRelevantResults: No Pexels results for 'longarone valley memorial italy' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'alpine memorial'"
+    }
+  ],
+  "story_id": "st-2026-12-07T1107Z-vajont-dam",
+  "packet_id": "2026-12-02",
+  "sources": [
+    {
+      "title": "Vajont Dam - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vajont_Dam",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Vaiont Dam - Britannica",
+      "url": "https://www.britannica.com/topic/Vaiont-Dam",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "October 9, 1963: Vajont - Scientific American",
+      "url": "https://www.scientificamerican.com/blog/history-of-geology/october-9-1963-vajont/",
+      "type": "magazine"
+    },
+    {
+      "title": "Vajont Dam (Italy, 1963) - Association of State Dam Safety Officials case study",
+      "url": "https://damfailures.org/case-study/vajont-dam-italy-1963",
+      "type": "technical"
+    },
+    {
+      "title": "The Vajont landslide - Italian Civil Protection Department",
+      "url": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/vajont-landslide/",
+      "type": "government"
+    }
+  ]
+}
