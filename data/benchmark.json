@@ -35,44 +35,44 @@
   },
   "categories": {
     "disappearance": {
-      "n": 71,
-      "residual_log10": -0.016,
-      "multiplier": 0.96,
-      "standard_error": 0.084,
+      "n": 60,
+      "residual_log10": 0.085,
+      "multiplier": 1.22,
+      "standard_error": 0.104,
       "usable": false,
-      "within_category_sd_log10": 0.712
+      "within_category_sd_log10": 0.805
     },
     "unexplained": {
-      "n": 205,
-      "residual_log10": 0.056,
-      "multiplier": 1.14,
-      "standard_error": 0.064,
+      "n": 221,
+      "residual_log10": 0.088,
+      "multiplier": 1.22,
+      "standard_error": 0.061,
       "usable": false,
-      "within_category_sd_log10": 0.91
-    },
-    "murder_coldcase": {
-      "n": 101,
-      "residual_log10": -0.401,
-      "multiplier": 0.4,
-      "standard_error": 0.091,
-      "usable": true,
-      "within_category_sd_log10": 0.91
-    },
-    "science_nature": {
-      "n": 34,
-      "residual_log10": -0.04,
-      "multiplier": 0.91,
-      "standard_error": 0.12,
-      "usable": false,
-      "within_category_sd_log10": 0.702
+      "within_category_sd_log10": 0.909
     },
     "historical": {
-      "n": 36,
-      "residual_log10": 0.21,
-      "multiplier": 1.62,
-      "standard_error": 0.128,
+      "n": 29,
+      "residual_log10": 0.162,
+      "multiplier": 1.45,
+      "standard_error": 0.188,
       "usable": false,
-      "within_category_sd_log10": 0.77
+      "within_category_sd_log10": 1.012
+    },
+    "murder_coldcase": {
+      "n": 102,
+      "residual_log10": -0.35,
+      "multiplier": 0.45,
+      "standard_error": 0.08,
+      "usable": true,
+      "within_category_sd_log10": 0.813
+    },
+    "science_nature": {
+      "n": 40,
+      "residual_log10": -0.194,
+      "multiplier": 0.64,
+      "standard_error": 0.102,
+      "usable": false,
+      "within_category_sd_log10": 0.643
     }
   },
   "category_keywords": {
@@ -143,13 +143,13 @@
   },
   "category_signal_notes": "Residuals are measured against same-size peers, so they carry content-type signal with channel size divided out. Raw per-category view medians are NOT usable - they track the size mix of whichever channels the query surfaced (median subs per category ranged 1,860 to 988,500). These multipliers are for TOPIC SELECTION only and never multiply a predicted view count: between-category spread (0.93 log10) is about the same as within-category spread (0.97 log10), so they rank topic types but cannot forecast an individual video.",
   "category_provenance": {
-    "recomputed_at": "2026-11-30T16:11:32Z",
-    "from_scan_at": "2026-11-30T16:11:32Z",
-    "scanned_videos": 592,
-    "videos_used": 583,
+    "recomputed_at": "2026-12-07T16:16:08Z",
+    "from_scan_at": "2026-12-07T16:16:08Z",
+    "scanned_videos": 598,
+    "videos_used": 590,
     "size_fit": {
-      "intercept": 1.8919,
-      "slope": 0.5854
+      "intercept": 1.8759,
+      "slope": 0.582
     },
     "method": "per-category mean of log10(views) residuals against a least-squares fit on log10(subscribers); multiplier = 10^mean_residual, where 1.0 is par for a channel that size",
     "usable_rule": "n >= 25 and |residual| > 2.0 standard errors"
