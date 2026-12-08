@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "gt93jL5ybEc",
+  "title": "Starve This Jellyfish And It Starts Life Over",
+  "url": "https://youtube.com/watch?v=gt93jL5ybEc",
+  "uploaded_at": "2026-12-08T11:11:39Z",
+  "topic_subject": "Turritopsis dohrnii",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "35",
+    "story_type": "natural-wonder",
+    "length_seconds": "35"
+  },
+  "prediction": {
+    "predicted_views": 636,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 296,
+      "n_excluded_no_signal": 18,
+      "median_recent": 632.0,
+      "blended_baseline": 636,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 131,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 636,
+      "low": 197,
+      "high": 2050,
+      "band_factor": 3.2,
+      "text": "197-2,050",
+      "basis": "about 3x either way, from backtested error (296 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "Starve this jellyfish and it starts its life over. Turritopsis dohrnii, four and a half millimetres across, first found in the Mediterranean.",
+        "visual_query": "mediterranean sea jellyfish underwater",
+        "visual_fallback": "jellyfish drifting"
+      },
+      {
+        "narration": "Damage it, chill it, or stop feeding it, and the bell shrinks. The tentacles get reabsorbed. It sinks to the seafloor as a blob.",
+        "visual_query": "tiny jellyfish macro underwater",
+        "visual_fallback": "plankton macro"
+      },
+      {
+        "narration": "Within a day or two that blob is a polyp again, the stage it hatched from. So is it immortal?",
+        "visual_query": "coral seafloor polyp macro",
+        "visual_fallback": "seafloor rocks"
+      },
+      {
+        "narration": "Biologists call the trick transdifferentiation: its adult cells convert directly into different cell types. Nobody found it on purpose. Starved specimens in a lab did it on their own.",
+        "visual_query": "marine biology laboratory microscope",
+        "visual_fallback": "lab microscope"
+      },
+      {
+        "narration": "And in the open ocean it has never been watched doing this. Most get eaten or fall sick long before they need the reset. Biologically immortal, routinely killed anyway.",
+        "visual_query": "deep mediterranean open water",
+        "visual_fallback": "open ocean"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 124,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 3,
+    "subject": "Turritopsis dohrnii",
+    "article": "Turritopsis dohrnii",
+    "article_url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "The adult medusa of Turritopsis dohrnii is about 4.5 mm across and the species was first found in the Mediterranean Sea.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "100% of the claim's wording appears in the reference article, including 2 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Under starvation, physical damage or a sudden temperature or salinity change the medusa shrinks and reabsorbs its tentacles, then settles on the seafloor as a cyst.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "82% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The cyst becomes a polyp again, the species' earliest life stage, in roughly 24 to 36 hours.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "Natural History Museum: the cyst becomes a new polyp over roughly 24 to 36 hours. Narration says 'within a day or two' to stay inside that range. Wikipedia notes about 20-40 percent of mature medusae skip the cyst stage.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html"
+      },
+      {
+        "claim": "The reversal works by transdifferentiation, in which differentiated cells become other cell types, and it was identified when laboratory specimens were left to starve by accident.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "76% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The reversal has not been observed in the wild, and most individuals are thought to die as medusae from predation or disease.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "92% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "Starve this jellyfish and it starts its life over",
+        "stopping_power": 9,
+        "specificity": 8,
+        "open_loop": 9,
+        "no_context_required": 10,
+        "total": 36,
+        "why": "An instruction with an impossible result, and it needs no biology at all."
+      },
+      {
+        "text": "This animal is four millimetres wide and biologically immortal",
+        "stopping_power": 8,
+        "specificity": 8,
+        "open_loop": 7,
+        "no_context_required": 8,
+        "total": 31,
+        "why": "Leads on the size-to-claim mismatch."
+      },
+      {
+        "text": "Scientists found this by accident, over a long weekend",
+        "stopping_power": 7,
+        "specificity": 6,
+        "open_loop": 8,
+        "no_context_required": 5,
+        "total": 26,
+        "why": "Leads on the lab accident, but the viewer does not yet know what was found."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "It is the only one that works as a thing the viewer could imagine doing, lands with zero setup, and keeps the real question, whether that means it cannot die, open until the last segment."
+    },
+    "opening_line": "Starve this jellyfish and it starts its life over."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'coral seafloor polyp macro' failed: NoRelevantResults: No Pexels results for 'coral seafloor polyp macro' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'seafloor rocks'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 4 anchored query 'deep mediterranean open water' failed: NoRelevantResults: No Pexels results for 'deep mediterranean open water' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'open ocean'"
+    }
+  ],
+  "story_id": "st-2026-12-08T1107Z-turritopsis-dohrnii",
+  "packet_id": "2026-12-02",
+  "sources": [
+    {
+      "title": "Turritopsis dohrnii - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Immortal jellyfish: the secret to cheating death - Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html",
+      "type": "museum"
+    },
+    {
+      "title": "The Immortal Jellyfish - American Museum of Natural History",
+      "url": "https://www.amnh.org/explore/news-blogs/research-posts/the-immortal-jellyfish",
+      "type": "museum"
+    }
+  ]
+}
