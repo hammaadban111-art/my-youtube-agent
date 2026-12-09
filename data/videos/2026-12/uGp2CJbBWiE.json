@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "uGp2CJbBWiE",
+  "title": "Japan Built An Airport That Won't Stop Sinking",
+  "url": "https://youtube.com/watch?v=uGp2CJbBWiE",
+  "uploaded_at": "2026-12-09T06:11:05Z",
+  "topic_subject": "Kansai International Airport",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "35",
+    "story_type": "engineering-disaster",
+    "length_seconds": "35"
+  },
+  "prediction": {
+    "predicted_views": 628,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 298,
+      "n_excluded_no_signal": 18,
+      "median_recent": 623.5,
+      "blended_baseline": 628,
+      "prior_views": 960,
+      "own_data_weight": 0.983,
+      "blend_k": 5,
+      "days_of_history": 132,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 628,
+      "low": 195,
+      "high": 2024,
+      "band_factor": 3.2,
+      "text": "195-2,024",
+      "basis": "about 3x either way, from backtested error (298 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "This airport sits on an island that keeps sinking. Kansai International, opened in Osaka Bay, September 1994.",
+        "visual_query": "osaka bay artificial island airport",
+        "visual_fallback": "coastal airport"
+      },
+      {
+        "narration": "Engineers knew it would settle. The optimistic estimate: five point seven metres. By 1999 it had sunk eight point two.",
+        "visual_query": "airport runway aerial japan",
+        "visual_fallback": "runway aerial"
+      },
+      {
+        "narration": "A million sand drains were driven into the seabed to squeeze water out of the clay. It still outpaced the maths. So why is the terminal level?",
+        "visual_query": "seabed dredging construction barge",
+        "visual_fallback": "dredging barge"
+      },
+      {
+        "narration": "Because Renzo Piano's terminal stands on adjustable columns. When a corner drops, crews slide metal plates in at the base and jack the building level again.",
+        "visual_query": "airport terminal steel columns",
+        "visual_fallback": "terminal interior"
+      },
+      {
+        "narration": "The sinking was never the failure. It was the design brief. The rate fell from fifty centimetres a year to seven, and the island is still settling, one shim at a time.",
+        "visual_query": "osaka bay seawall japan",
+        "visual_fallback": "sea wall"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 122,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 3,
+    "subject": "Kansai International Airport",
+    "article": "Kansai International Airport",
+    "article_url": "https://en.wikipedia.org/wiki/Kansai_International_Airport",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "Kansai International Airport opened in September 1994 on an artificial island in Osaka Bay.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "100% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The most optimistic prediction was that the island would settle 5.7 m; by 1999 it had sunk 8.2 m.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "78% of the claim's wording appears in the reference article, including 5 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "About a million sand drains were built into the soft seabed clay to drive water out of it and consolidate it.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "77% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The terminal stands on adjustable columns that are extended by inserting thick metal plates at their bases.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "92% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The subsidence rate fell from about 50 cm per year in 1994 to about 7 cm per year in 2008.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "83% of the claim's wording appears in the reference article, including 4 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "This airport sits on an island that keeps sinking",
+        "stopping_power": 9,
+        "specificity": 8,
+        "open_loop": 9,
+        "no_context_required": 10,
+        "total": 36,
+        "why": "Present tense, still happening, and absurd for something planes land on."
+      },
+      {
+        "text": "Crews jack this airport terminal back up as it drops",
+        "stopping_power": 8,
+        "specificity": 9,
+        "open_loop": 8,
+        "no_context_required": 7,
+        "total": 32,
+        "why": "Leads on the maintenance fix, which is the payoff rather than the setup."
+      },
+      {
+        "text": "The island was meant to sink five metres, not eight",
+        "stopping_power": 7,
+        "specificity": 9,
+        "open_loop": 8,
+        "no_context_required": 6,
+        "total": 30,
+        "why": "Leads on the numbers, but 'the island' means nothing yet."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "It is the only one that lands with no setup at all and stays in the present tense, which keeps the open loop, whether the building is actually in danger, alive until the resolution."
+    },
+    "opening_line": "This airport sits on an island that keeps sinking."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 0 anchored query 'osaka bay artificial island airport' failed: NoRelevantResults: No Pexels results for 'osaka bay artificial island airport' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'coastal airport'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'seabed dredging construction barge' failed: NoRelevantResults: No Pexels results for 'seabed dredging construction barge' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'dredging barge'"
+    }
+  ],
+  "story_id": "st-2026-12-09T0607Z-kansai-international-airport",
+  "packet_id": "2026-12-02",
+  "sources": [
+    {
+      "title": "Kansai International Airport - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kansai_International_Airport",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Japan's sinking airport: how much lower can Kansai International go? - South China Morning Post",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3314436/japans-sinking-airport-how-much-lower-can-kansai-international-go",
+      "type": "news"
+    },
+    {
+      "title": "How to Save a Sinking Airport - Smithsonian / Air & Space",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/how-to-save-a-sinking-airport-180968985/",
+      "type": "magazine"
+    }
+  ]
+}
