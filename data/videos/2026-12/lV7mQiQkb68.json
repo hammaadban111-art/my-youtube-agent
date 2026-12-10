@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "lV7mQiQkb68",
+  "title": "They Carved This Whole Temple Down Out Of One Rock",
+  "url": "https://youtube.com/watch?v=lV7mQiQkb68",
+  "uploaded_at": "2026-12-10T06:13:10Z",
+  "topic_subject": "Kailasa temple",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "60",
+    "story_type": "ancient-site",
+    "length_seconds": "60"
+  },
+  "prediction": {
+    "predicted_views": 628,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 300,
+      "n_excluded_no_signal": 18,
+      "median_recent": 623.5,
+      "blended_baseline": 628,
+      "prior_views": 960,
+      "own_data_weight": 0.984,
+      "blend_k": 5,
+      "days_of_history": 133,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 628,
+      "low": 195,
+      "high": 2024,
+      "band_factor": 3.2,
+      "text": "195-2,024",
+      "basis": "about 3x either way, from backtested error (300 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "This temple was carved downward out of a single rock. Ellora, in Maharashtra, India. Most buildings go up, stone by stone. Kailasa went down. Carvers climbed a basalt cliff, started cutting, and everything below them became a temple.",
+        "visual_query": "ellora cave temple maharashtra",
+        "visual_fallback": "carved stone temple"
+      },
+      {
+        "narration": "There is no join anywhere in it. No mortar, no blocks, no seams. The courtyard alone runs eighty-two metres. The shrine rises thirty-two metres from the floor of a pit the builders dug themselves. Every pillar and elephant was once solid cliff.",
+        "visual_query": "rock cut hindu temple india",
+        "visual_fallback": "stone courtyard ruins"
+      },
+      {
+        "narration": "So how do you plan that? Carving down means you cannot undo anything. A chisel that goes too deep never comes back. No scaffolding stage, no trial wall, no second attempt. The whole design had to exist, finished, in somebody's head before the first cut.",
+        "visual_query": "basalt cliff carving chisel india",
+        "visual_fallback": "cliff rock face"
+      },
+      {
+        "narration": "Nobody signed it. There is no dedication inscription anywhere. Archaeologists credit the Rashtrakuta king Krishna the First, who ruled around 756 to 773, from two epigraphs naming Krishnaraja. The attribution is strong but not certain. The eighth century is as close as the record gets.",
+        "visual_query": "ancient indian stone shrine carving",
+        "visual_fallback": "indian temple carving"
+      },
+      {
+        "narration": "And the labour? The archaeologist Dhavalikar worked it out: about two hundred fifty workers, cutting four cubic feet of rock each per day, for roughly five and a half years. Not centuries. Five years to delete a hillside, and leave a finished temple standing in the middle of the hole they made.",
+        "visual_query": "ellora rock temple courtyard",
+        "visual_fallback": "temple shrine tower"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 222,
+    "duration_seconds": 60.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+25%",
+    "target_length_seconds": 60.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 1,
+    "subject": "Kailasa temple",
+    "article": "Kailasa Temple, Ellora",
+    "article_url": "https://en.wikipedia.org/wiki/Kailasa_Temple%2C_Ellora",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "The Kailasa temple at Ellora was excavated from a single rock, with carvers starting at the top and working downward.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "82% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The Kailasa temple courtyard is about 82 metres long and the top of its sanctuary stands 32.6 metres above the court floor.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "77% of the claim's wording appears in the reference article, including 3 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Kailasa was made by cutting rock away rather than assembling blocks, so the structure has no masonry joins.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "Follows directly from the article's monolithic single-rock excavation: no course of masonry is described anywhere in the structure.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"
+      },
+      {
+        "claim": "Kailasa has no dedicatory inscription and is attributed to the Rashtrakuta king Krishna I, who ruled about 756 to 773 CE, from two epigraphs naming Krishnaraja.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "87% of the claim's wording appears in the reference article, including 2 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "M. K. Dhavalikar estimated in 1982 that about 250 labourers cutting four cubic feet each per day could have finished the temple in roughly five and a half years.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "Article cites Dhavalikar (1982): about 4 cubic feet per person per day, 250 labourers, about 5.5 years.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "This temple was carved downward out of a single rock.",
+        "stopping_power": 9,
+        "specificity": 9,
+        "open_loop": 8,
+        "no_context_required": 9,
+        "total": 35,
+        "why": "Leads on the one physical fact that inverts how buildings work."
+      },
+      {
+        "text": "They started at the roof and dug straight down.",
+        "stopping_power": 8,
+        "specificity": 8,
+        "open_loop": 9,
+        "no_context_required": 7,
+        "total": 32,
+        "why": "Leads on the method as a riddle, but needs a beat to land."
+      },
+      {
+        "text": "Two hundred fifty workers removed a hill with chisels.",
+        "stopping_power": 8,
+        "specificity": 9,
+        "open_loop": 7,
+        "no_context_required": 7,
+        "total": 31,
+        "why": "Leads on the labour number, which is impressive but not strange."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "It states an impossibility about a building in ten words and the open loop it creates, how you carve a temple without being able to undo anything, is exactly what the script spends four segments answering."
+    },
+    "opening_line": "This temple was carved downward out of a single rock."
+  },
+  "degradations": [
+    {
+      "stage": "tts-rate",
+      "detail": "narration synthesised to 71.6s at +8%, outside the 0.85-1.15 speed window (needed 1.19)",
+      "fallback": "re-synthesised at +25%: 62.8s, speed 1.05"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'basalt cliff carving chisel india' failed: NoRelevantResults: No Pexels results for 'basalt cliff carving chisel india' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'cliff rock face'"
+    }
+  ],
+  "story_id": "st-2026-12-10T0607Z-kailasa-temple",
+  "packet_id": "2026-12-09",
+  "sources": [
+    {
+      "title": "Kailasa temple, Ellora - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora",
+      "type": "encyclopedia"
+    }
+  ]
+}
