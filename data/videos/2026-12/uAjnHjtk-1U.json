@@ -39,20 +39,33 @@
     }
   },
   "measurement": {
-    "measured_at": null,
-    "hours_after_upload": null,
-    "actual_views": null,
-    "likes": null,
-    "comment_count": null
+    "measured_at": "2026-12-11T11:12:58Z",
+    "hours_after_upload": 5.0,
+    "actual_views": 332,
+    "likes": 9,
+    "comment_count": 0,
+    "retention": {
+      "available": false,
+      "reason": "Analytics returned no retention rows yet (too few views, or data not processed \u2014 usually needs ~24-48h)."
+    }
   },
   "latest_measurement": {
-    "measured_at": null,
-    "hours_after_upload": null,
-    "actual_views": null,
-    "likes": null,
-    "comment_count": null
+    "measured_at": "2026-12-11T11:12:58Z",
+    "hours_after_upload": 5.0,
+    "actual_views": 332,
+    "likes": 9,
+    "comment_count": 0,
+    "retention": {
+      "available": false,
+      "reason": "Analytics returned no retention rows yet (too few views, or data not processed \u2014 usually needs ~24-48h)."
+    }
   },
-  "measurement_history": [],
+  "measurement_history": [
+    {
+      "measured_at": "2026-12-11T11:12:58Z",
+      "actual_views": 332
+    }
+  ],
   "comments": [],
   "script": {
     "segments": [
@@ -231,5 +244,11 @@
       "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
       "type": "government"
     }
-  ]
+  ],
+  "comments_status": {
+    "available": true,
+    "reason": null,
+    "disabled": false,
+    "checked_at": "2026-12-11T11:12:58Z"
+  }
 }
