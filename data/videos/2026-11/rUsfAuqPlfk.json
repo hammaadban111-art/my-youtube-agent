@@ -45,8 +45,8 @@
     }
   },
   "latest_measurement": {
-    "measured_at": "2026-12-11T05:53:30Z",
-    "hours_after_upload": 719.7,
+    "measured_at": "2026-12-11T06:12:38Z",
+    "hours_after_upload": 720.0,
     "actual_views": 225,
     "likes": 3,
     "comment_count": 0,
@@ -603,6 +603,10 @@
     {
       "measured_at": "2026-12-11T05:53:30Z",
       "actual_views": 225
+    },
+    {
+      "measured_at": "2026-12-11T06:12:38Z",
+      "actual_views": 225
     }
   ],
   "comments": [],
@@ -708,8 +712,8 @@
       }
     ]
   },
-  "final": false,
-  "finalized_at": null,
+  "final": true,
+  "finalized_at": "2026-12-11T06:12:38Z",
   "privacy_status": "public",
   "niche": "unsolved mysteries and bizarre history",
   "hook": {
@@ -788,6 +792,6 @@
     "available": true,
     "reason": null,
     "disabled": false,
-    "checked_at": "2026-12-11T05:53:30Z"
+    "checked_at": "2026-12-11T06:12:38Z"
   }
 }

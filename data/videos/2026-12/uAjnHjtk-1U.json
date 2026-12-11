@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "uAjnHjtk-1U",
+  "title": "Engineers Pushed A 5,000-Ton Lighthouse Half A Mile Inland",
+  "url": "https://youtube.com/watch?v=uAjnHjtk-1U",
+  "uploaded_at": "2026-12-11T06:12:36Z",
+  "topic_subject": "Cape Hatteras Lighthouse",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "35",
+    "story_type": "engineering-disaster",
+    "length_seconds": "35"
+  },
+  "prediction": {
+    "predicted_views": 628,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 302,
+      "n_excluded_no_signal": 18,
+      "median_recent": 623.5,
+      "blended_baseline": 628,
+      "prior_views": 960,
+      "own_data_weight": 0.984,
+      "blend_k": 5,
+      "days_of_history": 134,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 628,
+      "low": 195,
+      "high": 2023,
+      "band_factor": 3.2,
+      "text": "195-2,023",
+      "basis": "about 3x either way, from backtested error (302 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "They moved a five-thousand-ton lighthouse half a mile inland. Cape Hatteras, North Carolina. Two hundred feet of solid brick.",
+        "visual_query": "cape hatteras lighthouse outer banks",
+        "visual_fallback": "tall brick lighthouse"
+      },
+      {
+        "narration": "It was finished in 1870, set well back from the water. By the late nineties the Atlantic had eaten the beach down to fifteen feet from the base.",
+        "visual_query": "outer banks beach erosion atlantic",
+        "visual_fallback": "eroding sand beach"
+      },
+      {
+        "narration": "Abandon it, or move it? Nothing this tall had ever been moved. Congress paid, and International Chimney Corporation took the job.",
+        "visual_query": "north carolina barrier island shoreline",
+        "visual_fallback": "coastal dunes shoreline"
+      },
+      {
+        "narration": "They cut the tower off its foundation, lifted it, and slid steel beams underneath like railway track, riding on roller dollies.",
+        "visual_query": "steel beams hydraulic jacks construction",
+        "visual_fallback": "heavy steel rig"
+      },
+      {
+        "narration": "Then hydraulic jacks pushed it five feet at a time, resetting after every shove. Twenty-three days, two thousand nine hundred feet, eleven point eight million dollars. It arrived standing, and it still works.",
+        "visual_query": "cape hatteras lighthouse beam night",
+        "visual_fallback": "lighthouse light beam"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 122,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 2,
+    "subject": "Cape Hatteras Lighthouse",
+    "article": "Cape Hatteras Lighthouse",
+    "article_url": "https://en.wikipedia.org/wiki/Cape_Hatteras_Lighthouse",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "The Cape Hatteras Lighthouse in North Carolina is a 200-foot brick tower weighing about 5,000 tons.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "100% of the claim's wording appears in the reference article, including 2 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The present Cape Hatteras tower was completed in 1870, and by the late 1990s shoreline erosion had left it about 15 feet from the water's edge.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "Wikipedia: present tower completed 1870, first lit December 1871; erosion had left it just 15 feet (4.6 m) from the water's edge.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://en.wikipedia.org/wiki/Cape_Hatteras_Light"
+      },
+      {
+        "claim": "Congress allocated funding for the relocation in 1998 and International Chimney Corporation of Buffalo, New York was the general contractor.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "92% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The tower was cut free and carried on steel track beams fitted with roller dollies.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "NPS: steel track beams became rails and roller dollies permitted the support frame to move along the track.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+      },
+      {
+        "claim": "Horizontally mounted hydraulic jacks pushed the lighthouse along the track in roughly five-foot increments, moving it 2,900 feet between 17 June and 9 July 1999 at a cost of about $11.8 million.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "NPS: horizontally mounted hydraulic jacks pushed the tower along the track in 5-foot increments, resetting between pushes; cost $11.8 million, 23 days of travel. Wikipedia dates the move 17 June to 9 July 1999 over 2,900 feet.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "They moved a five-thousand-ton lighthouse half a mile inland.",
+        "stopping_power": 9,
+        "specificity": 9,
+        "open_loop": 8,
+        "no_context_required": 9,
+        "total": 35,
+        "why": "Leads on the absurd number attached to an object nobody thinks can move."
+      },
+      {
+        "text": "The sea got within fifteen feet of the tower.",
+        "stopping_power": 8,
+        "specificity": 8,
+        "open_loop": 8,
+        "no_context_required": 7,
+        "total": 31,
+        "why": "Leads on the jeopardy, but needs you to know the tower exists."
+      },
+      {
+        "text": "Hydraulic jacks shoved it five feet at a time.",
+        "stopping_power": 7,
+        "specificity": 9,
+        "open_loop": 6,
+        "no_context_required": 6,
+        "total": 28,
+        "why": "Leads on the method, which lands better as the payoff."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "Five thousand tons and half a mile are both concrete and both sound impossible together, and it needs no setup at all, which the other two do."
+    },
+    "opening_line": "They moved a five-thousand-ton lighthouse half a mile inland."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 0 anchored query 'cape hatteras lighthouse outer banks' failed: NoRelevantResults: No Pexels results for 'cape hatteras lighthouse outer banks' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'tall brick lighthouse'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 1 anchored query 'outer banks beach erosion atlantic' failed: NoRelevantResults: No Pexels results for 'outer banks beach erosion atlantic' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'eroding sand beach'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'north carolina barrier island shoreline' failed: NoRelevantResults: No Pexels results for 'north carolina barrier island shoreline' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'coastal dunes shoreline'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 4 anchored query 'cape hatteras lighthouse beam night' failed: NoRelevantResults: No Pexels results for 'cape hatteras lighthouse beam night' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'lighthouse light beam'"
+    }
+  ],
+  "story_id": "st-2026-12-11T0607Z-cape-hatteras-lighthouse",
+  "packet_id": "2026-12-09",
+  "sources": [
+    {
+      "title": "Cape Hatteras Light - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cape_Hatteras_Light",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Moving the Cape Hatteras Lighthouse - National Park Service",
+      "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+      "type": "government"
+    }
+  ]
+}
