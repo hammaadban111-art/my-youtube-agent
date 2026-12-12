@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "df9XGqVvh64",
+  "title": "This Antarctic Pond Will Not Freeze At Minus Fifty",
+  "url": "https://youtube.com/watch?v=df9XGqVvh64",
+  "uploaded_at": "2026-12-12T11:13:04Z",
+  "topic_subject": "Don Juan Pond",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "35",
+    "story_type": "natural-wonder",
+    "length_seconds": "35"
+  },
+  "prediction": {
+    "predicted_views": 618,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 304,
+      "n_excluded_no_signal": 18,
+      "median_recent": 613.5,
+      "blended_baseline": 618,
+      "prior_views": 960,
+      "own_data_weight": 0.984,
+      "blend_k": 5,
+      "days_of_history": 135,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 618,
+      "low": 192,
+      "high": 1991,
+      "band_factor": 3.2,
+      "text": "192-1,991",
+      "basis": "about 3x either way, from backtested error (304 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "This pond stays liquid at minus fifty degrees Celsius. Wright Valley, Antarctica. Nothing else on the continent refuses to freeze like it.",
+        "visual_query": "antarctic dry valleys landscape",
+        "visual_fallback": "barren frozen valley"
+      },
+      {
+        "narration": "Don Juan Pond is about ten centimetres deep, and measured salinity runs past forty percent.",
+        "visual_query": "shallow salt pond antarctica",
+        "visual_fallback": "shallow salt flat"
+      },
+      {
+        "narration": "That is roughly thirty percent saltier than the Dead Sea, the saltiest water on the planet. So what keeps the ice out?",
+        "visual_query": "white salt crust ground antarctica",
+        "visual_fallback": "salt crusted ground"
+      },
+      {
+        "narration": "Calcium chloride, not table salt. It is about ninety-five percent of the load, and it drags the freezing point far lower than sodium chloride can.",
+        "visual_query": "antarctic valley rock soil",
+        "visual_fallback": "dry rocky soil"
+      },
+      {
+        "narration": "Where the brine comes from is still argued. A 2013 paper says soil salts pull moisture out of the air; a 2017 study says deep groundwater. NASA watches it either way, because Mars may do the same trick.",
+        "visual_query": "mars like antarctic terrain",
+        "visual_fallback": "red rocky desert"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 122,
+    "duration_seconds": 35.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 35.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 2,
+    "subject": "Don Juan Pond",
+    "article": "Don Juan Pond",
+    "article_url": "https://en.wikipedia.org/wiki/Don_Juan_Pond",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "Don Juan Pond in Antarctica's Wright Valley stays liquid at temperatures as low as -50 C and almost never freezes.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "92% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Don Juan Pond is only about 10 centimetres deep in places, with measured salinity above 40 percent.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "NASA: about 10 cm deep, salinity over 40 percent. Wikipedia records about 10 cm in January 1997 against a 2.1 m maximum, so the narration says 'about ten centimetres' rather than a fixed depth.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://science.nasa.gov/earth/earth-observatory/saltiest-pond-on-earth-84955/"
+      },
+      {
+        "claim": "Don Juan Pond is roughly 30 percent saltier than the Dead Sea and is the saltiest known natural water body on Earth.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "67% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Don Juan Pond's brine is dominated by calcium chloride, about 95 percent of its dissolved salts, which depresses the freezing point further than sodium chloride.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "NASA: composition about 95 percent calcium chloride, which lowers water's freezing point. Wikipedia confirms calcium chloride dominance.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://science.nasa.gov/earth/earth-observatory/saltiest-pond-on-earth-84955/"
+      },
+      {
+        "claim": "The source of Don Juan Pond's brine is disputed: a 2013 Scientific Reports paper argues for near-surface salts absorbing atmospheric moisture, while a 2017 study argues for deep groundwater, and NASA studies the pond as a Mars analogue.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "Wikipedia: Dickson et al. 2013 hygroscopic near-surface brines versus Toner et al. 2017 deep groundwater upwelling, with the relative importance still uncertain. NASA frames the pond as a Mars analogue.",
+        "correction": null,
+        "method": "claude-research",
+        "source": "https://en.wikipedia.org/wiki/Don_Juan_Pond"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "This pond stays liquid at minus fifty degrees Celsius.",
+        "stopping_power": 9,
+        "specificity": 9,
+        "open_loop": 8,
+        "no_context_required": 9,
+        "total": 35,
+        "why": "Leads on a flat physical impossibility with a hard number."
+      },
+      {
+        "text": "The saltiest water on Earth is ten centimetres deep.",
+        "stopping_power": 9,
+        "specificity": 9,
+        "open_loop": 8,
+        "no_context_required": 8,
+        "total": 34,
+        "why": "Leads on the mismatch between superlative and scale."
+      },
+      {
+        "text": "It is about thirty percent saltier than the Dead Sea.",
+        "stopping_power": 7,
+        "specificity": 8,
+        "open_loop": 7,
+        "no_context_required": 8,
+        "total": 30,
+        "why": "Leads on a comparison, which reads as a statistic not a shock."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "Minus fifty is a number everyone can feel, and the question it raises, what is in the water, is the one the script answers in the fourth segment."
+    },
+    "opening_line": "This pond stays liquid at minus fifty degrees Celsius."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 1 anchored query 'shallow salt pond antarctica' failed: NoRelevantResults: No Pexels results for 'shallow salt pond antarctica' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'shallow salt flat'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'white salt crust ground antarctica' failed: NoRelevantResults: No Pexels results for 'white salt crust ground antarctica' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'salt crusted ground'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'antarctic valley rock soil' failed: NoRelevantResults: No Pexels results for 'antarctic valley rock soil' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'dry rocky soil'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 4 anchored query 'mars like antarctic terrain' failed: NoRelevantResults: No Pexels results for 'mars like antarctic terrain' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'red rocky desert'"
+    }
+  ],
+  "story_id": "st-2026-12-12T1107Z-don-juan-pond",
+  "packet_id": "2026-12-09",
+  "sources": [
+    {
+      "title": "Don Juan Pond - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Don_Juan_Pond",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "The Saltiest Pond on Earth - NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/saltiest-pond-on-earth-84955/",
+      "type": "government"
+    }
+  ]
+}
