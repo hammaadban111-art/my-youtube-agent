@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "system_version": "phase1-stabilize",
+  "video_id": "NtaacwApxns",
+  "title": "Eighteen People Walked A Four-Ton Statue Down A Road",
+  "url": "https://youtube.com/watch?v=NtaacwApxns",
+  "uploaded_at": "2026-12-12T06:12:57Z",
+  "topic_subject": "Moai",
+  "editorial": {
+    "experiment": "video-length",
+    "arm": "60",
+    "story_type": "ancient-site",
+    "length_seconds": "60"
+  },
+  "prediction": {
+    "predicted_views": 618,
+    "model_version": "baseline-v2-benchmark",
+    "confidence": "medium",
+    "basis": {
+      "n_samples": 304,
+      "n_excluded_no_signal": 18,
+      "median_recent": 613.5,
+      "blended_baseline": 618,
+      "prior_views": 960,
+      "own_data_weight": 0.984,
+      "blend_k": 5,
+      "days_of_history": 135,
+      "self_improve_active": false,
+      "self_improve_held_until": null,
+      "note": "median of recent videos blended with the niche benchmark; learning gated until day 5"
+    },
+    "predicted_range": {
+      "point": 618,
+      "low": 192,
+      "high": 1991,
+      "band_factor": 3.2,
+      "text": "192-1,991",
+      "basis": "about 3x either way, from backtested error (304 of our own videos so far)"
+    }
+  },
+  "measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "latest_measurement": {
+    "measured_at": null,
+    "hours_after_upload": null,
+    "actual_views": null,
+    "likes": null,
+    "comment_count": null
+  },
+  "measurement_history": [],
+  "comments": [],
+  "script": {
+    "segments": [
+      {
+        "narration": "Eighteen people walked a four-ton statue down a road. Rapa Nui, Easter Island, 2012. They were testing an answer to a nine-hundred-statue question.",
+        "visual_query": "easter island moai statues coast",
+        "visual_fallback": "stone statues grassland"
+      },
+      {
+        "narration": "More than nine hundred moai stand on the island. Almost every one was cut from compressed volcanic ash at a single quarry, Rano Raraku, which still holds three hundred and ninety-four of them part-finished. The average statue is four metres tall and about twelve and a half tonnes.",
+        "visual_query": "rano raraku quarry easter island",
+        "visual_fallback": "volcanic hillside quarry"
+      },
+      {
+        "narration": "So how do you shift twelve tonnes with no wheels, no draft animals and no metal tools? And the biggest one never left the quarry at all. Unfinished, lying on its back in the rock, it is twenty-one metres long and would have weighed over a hundred and forty tonnes.",
+        "visual_query": "unfinished moai carved bedrock",
+        "visual_fallback": "half carved stone"
+      },
+      {
+        "narration": "Terry Hunt and Carl Lipo took the islanders' own account seriously. The stories said the statues walked. And look at the shape: the moai lean forward, and the base is wide and curved, not flat. Rock one of those from side to side and it takes a step.",
+        "visual_query": "moai statue profile forward lean",
+        "visual_fallback": "stone figure silhouette"
+      },
+      {
+        "narration": "Their replica did exactly that. Three ropes, two teams rocking it, one steadying from behind, and roughly a hundred metres of road in under an hour. Critics call it a stunt and the argument is still running. But that curved, forward-tilted base is not an accident.",
+        "visual_query": "easter island volcanic grass road",
+        "visual_fallback": "grassy island track"
+      }
+    ],
+    "segment_count": 5,
+    "word_count": 215,
+    "duration_seconds": 60.0,
+    "voice": "en-US-GuyNeural",
+    "tts_rate": "+8%",
+    "target_length_seconds": 60.0
+  },
+  "grounding": {
+    "source": "wikipedia",
+    "status": "checked",
+    "verifier": "wikipedia-lexical+claude-research",
+    "researched_claims": 5,
+    "sources_cited": 2,
+    "subject": "Moai",
+    "article": "Moai",
+    "article_url": "https://en.wikipedia.org/wiki/Moai",
+    "source_relevant": true,
+    "coverage": 1.0,
+    "unverified_source": false,
+    "claims_checked": 5,
+    "supported": 5,
+    "silent": 0,
+    "contradicted": 0,
+    "misleading": 0,
+    "accuracy_flags": [],
+    "final_segment_grounded": true,
+    "final_segment_contradicted": false,
+    "final_segment_index": 4,
+    "verdicts": [
+      {
+        "claim": "In 2012 Terry Hunt and Carl Lipo's team moved a replica moai upright using as few as eighteen people.",
+        "segment_index": 0,
+        "verdict": "SUPPORTED",
+        "note": "85% of the claim's wording appears in the reference article, including 1 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "More than 900 moai are known on Rapa Nui, almost all carved from compressed volcanic ash at the Rano Raraku quarry, averaging about 4 metres tall and 12.5 tonnes.",
+        "segment_index": 1,
+        "verdict": "SUPPORTED",
+        "note": "95% of the claim's wording appears in the reference article, including 4 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "The largest unfinished moai still in the Rano Raraku quarry is about 21 metres long and would have weighed roughly 145 to 165 tonnes.",
+        "segment_index": 2,
+        "verdict": "SUPPORTED",
+        "note": "87% of the claim's wording appears in the reference article, including 3 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "Hunt and Lipo's walking hypothesis holds that moai were rocked side to side and pulled forward upright with ropes, exploiting the statues' forward lean and wide curved bases.",
+        "segment_index": 3,
+        "verdict": "SUPPORTED",
+        "note": "79% of the claim's wording appears in the reference article",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      },
+      {
+        "claim": "In the 2012 test three ropes and two rocking teams moved the replica about 100 metres in under an hour, and Jo Anne Van Tilburg called the work a stunt rather than an experiment.",
+        "segment_index": 4,
+        "verdict": "SUPPORTED",
+        "note": "75% of the claim's wording appears in the reference article, including 2 number(s)",
+        "correction": null,
+        "method": "wikipedia-lexical"
+      }
+    ]
+  },
+  "final": false,
+  "finalized_at": null,
+  "privacy_status": "public",
+  "niche": "unsolved mysteries and bizarre history",
+  "hook": {
+    "candidates": [
+      {
+        "text": "Eighteen people walked a four-ton statue down a road.",
+        "stopping_power": 9,
+        "specificity": 9,
+        "open_loop": 8,
+        "no_context_required": 9,
+        "total": 35,
+        "why": "Leads on a feat that sounds like a category error, with a hard number."
+      },
+      {
+        "text": "The Easter Island heads have whole bodies buried underneath.",
+        "stopping_power": 9,
+        "specificity": 8,
+        "open_loop": 8,
+        "no_context_required": 9,
+        "total": 34,
+        "why": "Leads on correcting what everyone thinks they know."
+      },
+      {
+        "text": "One statue left in the quarry weighs over a hundred tonnes.",
+        "stopping_power": 8,
+        "specificity": 9,
+        "open_loop": 7,
+        "no_context_required": 7,
+        "total": 31,
+        "why": "Leads on scale, which escalates better in the middle."
+      }
+    ],
+    "choice": {
+      "chosen_index": 0,
+      "reason": "Walking a statue is an image that refuses to resolve on its own, so it holds the loop for four segments, while the buried-bodies hook answers itself in the same breath."
+    },
+    "opening_line": "Eighteen people walked a four-ton statue down a road."
+  },
+  "degradations": [
+    {
+      "stage": "pexels",
+      "detail": "segment 0 anchored query 'easter island moai statues coast' failed: NoRelevantResults: No Pexels results for 'easter island moai statues coast' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'stone statues grassland'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 1 anchored query 'rano raraku quarry easter island' failed: NoRelevantResults: No Pexels results for 'rano raraku quarry easter island' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'volcanic hillside quarry'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 2 anchored query 'unfinished moai carved bedrock' failed: NoRelevantResults: No Pexels results for 'unfinished moai carved bedrock' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'half carved stone'"
+    },
+    {
+      "stage": "pexels",
+      "detail": "segment 3 anchored query 'moai statue profile forward lean' failed: NoRelevantResults: No Pexels results for 'moai statue profile forward lean' met the relevance floor of 2",
+      "fallback": "used segment fallback query 'stone figure silhouette'"
+    }
+  ],
+  "story_id": "st-2026-12-12T0607Z-moai",
+  "packet_id": "2026-12-09",
+  "sources": [
+    {
+      "title": "Moai - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moai",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Easter Island Statues: Moved With a Rope-and-Rock Technique? - National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/120622-easter-island-statues-moved-hunt-lipo-science-rocked",
+      "type": "news"
+    }
+  ]
+}
